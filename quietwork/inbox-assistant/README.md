@@ -23,6 +23,10 @@ npm install
 npm test
 ```
 
+## Demo
+
+`npm run demo` runs the real pipeline and the real Claude triage on eight sample emails to a fictional agency (`demo/sample-inbox.json`: a client request, a new lead, an invoice dispute, an urgent ads outage, a newsletter, a phishing email with a prompt-injection attempt, a meeting change and an internal note). It needs `ANTHROPIC_API_KEY` and touches no real mailbox. It writes `demo/output/report.html`, which shows each email beside its category, flags, summary and draft.
+
 ## 1. Client config
 
 Copy `clients/example-agency.json` to `clients/<client-id>.local.json` (files ending in `.local.json` are not committed) and fill it in with the client:
@@ -82,5 +86,6 @@ The command exits with code 1 when any email failed, so a monitoring tool can al
 | `src/pipeline.ts` | One run: triage, label, draft, log |
 | `src/triage.ts` | Claude prompt and structured output |
 | `src/providers/gmail.ts`, `src/providers/outlook.ts` | Mailbox connectors (read, label, save drafts) |
+| `src/demo.ts`, `src/providers/sample.ts` | Demo on the sample inbox |
 | `src/state.ts` | Processed-message store and audit log |
 | `test/` | Tests with a fake mailbox and fake model, no network |

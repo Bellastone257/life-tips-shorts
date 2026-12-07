@@ -3,3 +3,4 @@ state/
 logs/
 .env
 clients/*.local.json
+demo/output/
