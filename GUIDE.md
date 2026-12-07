@@ -6,7 +6,7 @@
    Instructions it follows: `DAILY_AGENT.md`.
 2. **GitHub Actions** (`.github/workflows/daily.yml`) renders the video with Remotion, puts the MP4 in the
    **Releases → "videos"** page, and uploads it to YouTube (once the YouTube keys are added).
-3. **You (optional, ~5 min/week):** download the new MP4s from Releases → "videos" and schedule them in Buffer for TikTok + Instagram.
+3. **GitHub sends the video to Buffer**, which posts it right away to **YouTube Shorts, TikTok and Instagram Reels**. Nothing to do by hand.
 
 ## Project map
 | Path | What |
@@ -20,7 +20,17 @@
 
 Preview locally: `npm install`, then `npm run studio`.
 
-## YouTube setup (one time, ~20 min)
+## One-time setup: Buffer (~10 min, then never again)
+1. Make the 3 accounts with the same name: YouTube channel, TikTok, Instagram.
+   - Instagram: Settings → Account type → switch to **Creator** (free; needed for auto-posting Reels).
+   - TikTok: Settings → Account → switch to **Business account** (free; Buffer needs it for auto-posting).
+2. Create a free account at buffer.com and **connect the 3 channels** (YouTube, TikTok, Instagram). Free plan = 3 channels.
+3. In Buffer: **Settings → API** (publish.buffer.com/settings/api) → create an API key → copy it.
+4. In this GitHub repo: **Settings → Secrets and variables → Actions → New repository secret**.
+   Name `BUFFER_API_KEY`, paste the key, save.
+5. Keep this repo **public** so Buffer can download the video file from the Releases page.
+
+## Optional: YouTube direct upload (not needed if you use Buffer)
 1. https://console.cloud.google.com: create a project, then enable **YouTube Data API v3**.
 2. **OAuth consent screen**: External, add yourself as a test user, then **publish the app** ("In production"). Otherwise the key stops working after 7 days.
 3. **Credentials → Create OAuth client ID → Desktop app**: copy the client ID and secret.
