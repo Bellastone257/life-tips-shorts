@@ -1,0 +1,33 @@
+name: Monthly long video
+on:
+  schedule:
+    - cron: '23 16 1 * *'   # 1st of every month, ~17:23 Paris: last month's lessons -> one long video
+  workflow_dispatch: {}
+permissions:
+  contents: write
+jobs:
+  compile:
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    env:
+      BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: {node-version: 22, cache: npm}
+      - run: sudo apt-get update && sudo apt-get install -y fonts-noto-color-emoji
+      - run: npm ci
+      - run: node scripts/compile-month.mjs
+      - name: Publish + post
+        run: |
+          [ -f out/compilation.json ] || { echo "Nothing to compile this month"; exit 0; }
+          FILE=$(node -p "require('./out/compilation.json').file")
+          gh release view videos >/dev/null 2>&1 || gh release create videos --title "Daily videos" --notes "Rendered videos."
+          gh release upload videos "out/$FILE" --clobber
+          if [ -n "$BUFFER_API_KEY" ]; then
+            sleep 30
+            node scripts/post-buffer.mjs --long out/compilation.json "https://github.com/${{ github.repository }}/releases/download/videos/$FILE"
+            git config user.name "lesson-bot" && git config user.email "actions@users.noreply.github.com"
+            git add compilations.json && git commit -m "Posted $FILE" && git pull --rebase && git push
+          fi

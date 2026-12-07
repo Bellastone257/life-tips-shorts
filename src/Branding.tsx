@@ -28,3 +28,10 @@ export const Banner: React.FC = () => (
     </div>
   </AbsoluteFill>
 );
+
+/** Transparent Lia picture for the PDF product. */
+export const LiaSticker: React.FC<{mood: 'happy' | 'love' | 'sad' | 'shocked' | 'neutral'; armUp?: boolean}> = ({mood, armUp}) => (
+  <AbsoluteFill style={{alignItems: 'center', justifyContent: 'flex-end'}}>
+    <Lia who="lia" mood={mood} glasses armUp={armUp} height={980} />
+  </AbsoluteFill>
+);
