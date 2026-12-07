@@ -1,0 +1,36 @@
+name: Daily Mochi Short
+on:
+  schedule:
+    - cron: '7 16 * * *'   # every day 16:07 UTC (~11am US East, 5pm Europe) - good Shorts window
+  workflow_dispatch: {}
+permissions:
+  contents: write
+jobs:
+  post:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+      YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+      YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: {node-version: 22, cache: npm}
+      - run: sudo apt-get update && sudo apt-get install -y fonts-noto-color-emoji
+      - run: npm ci
+      - id: next
+        run: echo "id=$(node scripts/next-episode.mjs)" >> "$GITHUB_OUTPUT"
+      - run: node scripts/render.mjs ${{ steps.next.outputs.id }}
+      - uses: actions/upload-artifact@v4
+        with: {name: 'episode-${{ steps.next.outputs.id }}', path: 'out/${{ steps.next.outputs.id }}.mp4', retention-days: 30}
+      - name: Upload to YouTube
+        if: ${{ env.YT_REFRESH_TOKEN != '' }}
+        run: node scripts/upload-youtube.mjs ${{ steps.next.outputs.id }}
+      - name: Record as posted
+        run: |
+          if [ -z "$YT_REFRESH_TOKEN" ]; then
+            node -e "const fs=require('fs');const p=fs.existsSync('posted.json')?JSON.parse(fs.readFileSync('posted.json')):[];p.push({id:'${{ steps.next.outputs.id }}',youtube:null,date:new Date().toISOString()});fs.writeFileSync('posted.json',JSON.stringify(p,null,2)+'\n')"
+          fi
+          git config user.name "mochi-bot" && git config user.email "actions@users.noreply.github.com"
+          git add posted.json && git commit -m "Posted episode ${{ steps.next.outputs.id }}" && git push

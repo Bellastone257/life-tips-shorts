@@ -1,0 +1,70 @@
+{
+  "id": "004",
+  "title": "Mochi vs. a RAINY day ☔ #shorts #cute",
+  "description": "Rain can't stop Mochi! New Mochi episode every day! #mochi #cute #animation #shorts",
+  "tags": [
+    "cute",
+    "animation",
+    "cartoon",
+    "mochi",
+    "shorts",
+    "wholesome",
+    "rain",
+    "weather"
+  ],
+  "bg": [
+    "#A7C7E7",
+    "#E8F1FA"
+  ],
+  "scenes": [
+    {
+      "text": "Mochi HATES rain 😤",
+      "mood": "determined",
+      "action": "shake",
+      "prop": "rain",
+      "seconds": 2
+    },
+    {
+      "text": "drip... drip... DRIP",
+      "mood": "sad",
+      "action": "shrink",
+      "prop": "rain",
+      "seconds": 2
+    },
+    {
+      "text": "wait... PUDDLES?!",
+      "mood": "shocked",
+      "action": "jump",
+      "prop": "rain",
+      "seconds": 2
+    },
+    {
+      "text": "SPLASH! SPLASH! 💦",
+      "mood": "happy",
+      "action": "jump",
+      "prop": "rain",
+      "seconds": 2.2
+    },
+    {
+      "text": "rain is actually AWESOME",
+      "mood": "love",
+      "action": "wiggle",
+      "prop": "rain",
+      "seconds": 2
+    },
+    {
+      "text": "...now Mochi is SOAKED",
+      "mood": "sad",
+      "action": "idle",
+      "prop": "rain",
+      "seconds": 2
+    },
+    {
+      "text": "worth it 😌 follow for more!",
+      "mood": "proud",
+      "action": "zoom",
+      "prop": "sparkles",
+      "seconds": 2.4
+    }
+  ]
+}

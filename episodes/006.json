@@ -1,0 +1,71 @@
+{
+  "id": "006",
+  "title": "Mochi tries to be BRAVE 😨 #shorts #cute",
+  "description": "Mochi is scared of the dark... New Mochi episode every day! #mochi #cute #animation #shorts",
+  "tags": [
+    "cute",
+    "animation",
+    "cartoon",
+    "mochi",
+    "shorts",
+    "wholesome",
+    "brave",
+    "night",
+    "funny"
+  ],
+  "bg": [
+    "#3B3355",
+    "#7A6AA8"
+  ],
+  "scenes": [
+    {
+      "text": "Mochi is SCARED of the dark 😨",
+      "mood": "shocked",
+      "action": "shake",
+      "prop": "none",
+      "seconds": 2.2
+    },
+    {
+      "text": "what was THAT noise?!",
+      "mood": "shocked",
+      "action": "jump",
+      "prop": "none",
+      "seconds": 2
+    },
+    {
+      "text": "be BRAVE Mochi 💪",
+      "mood": "determined",
+      "action": "wiggle",
+      "prop": "none",
+      "seconds": 2
+    },
+    {
+      "text": "*slowly turns around*",
+      "mood": "curious",
+      "action": "zoom",
+      "prop": "none",
+      "seconds": 2
+    },
+    {
+      "text": "...it was a TINY STAR",
+      "mood": "love",
+      "action": "jump",
+      "prop": "stars",
+      "seconds": 2.2
+    },
+    {
+      "text": "Mochi is SO brave 😎",
+      "mood": "proud",
+      "action": "spin",
+      "prop": "sparkles",
+      "seconds": 2
+    },
+    {
+      "text": "comment 'brave' for Mochi 👇",
+      "mood": "happy",
+      "action": "zoom",
+      "prop": "stars",
+      "seconds": 2.4
+    }
+  ]
+}

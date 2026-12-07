@@ -1,0 +1,71 @@
+{
+  "id": "007",
+  "title": "It's Mochi's BIRTHDAY 🎂 #shorts #cute",
+  "description": "Everyone forgot... or did they? 🥹 New Mochi episode every day! #mochi #cute #animation #shorts",
+  "tags": [
+    "cute",
+    "animation",
+    "cartoon",
+    "mochi",
+    "shorts",
+    "wholesome",
+    "birthday",
+    "surprise",
+    "wholesome"
+  ],
+  "bg": [
+    "#FFC4D6",
+    "#FFF0F5"
+  ],
+  "scenes": [
+    {
+      "text": "today is Mochi's BIRTHDAY 🎂",
+      "mood": "happy",
+      "action": "jump",
+      "prop": "sparkles",
+      "seconds": 2
+    },
+    {
+      "text": "but nobody said anything...",
+      "mood": "sad",
+      "action": "idle",
+      "prop": "none",
+      "seconds": 2
+    },
+    {
+      "text": "not even ONE message 😢",
+      "mood": "sad",
+      "action": "shrink",
+      "prop": "rain",
+      "seconds": 2
+    },
+    {
+      "text": "Mochi goes home alone...",
+      "mood": "sleepy",
+      "action": "idle",
+      "prop": "none",
+      "seconds": 2
+    },
+    {
+      "text": "SURPRISE!!! 🎉",
+      "mood": "shocked",
+      "action": "jump",
+      "prop": "confetti",
+      "seconds": 1.8
+    },
+    {
+      "text": "they didn't FORGET 🥹",
+      "mood": "love",
+      "action": "wiggle",
+      "prop": "hearts",
+      "seconds": 2.2
+    },
+    {
+      "text": "say happy birthday to Mochi 👇",
+      "mood": "proud",
+      "action": "zoom",
+      "prop": "confetti",
+      "seconds": 2.4
+    }
+  ]
+}
