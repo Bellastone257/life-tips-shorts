@@ -1,4 +1,4 @@
-name: Render & upload lesson
+name: Render & upload lesson  # retry
 on:
   push:
     branches: [main]
