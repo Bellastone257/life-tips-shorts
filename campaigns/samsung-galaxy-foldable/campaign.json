@@ -1,0 +1,37 @@
+{
+  "name": "Samsung Galaxy Foldable Phone Clipping Campaign (ClippedIn, Content Rewards)",
+  "rules": [
+    "Approved Samsung assets only (the Google Drive in 'Reference materials'). No other footage, music or logos.",
+    "Own text hook in the first 2 seconds.",
+    "At least 15 seconds long.",
+    "Caption must contain \"Galaxy Z Fold8 Galaxy Z Fold8 Ultra\" plus #Ad and #ExploreGalaxy (in the caption, not a comment).",
+    "No explicit content. Never say \"Apple\".",
+    "Platforms: TikTok and Instagram. $2.00 per 1K views, $2 min / $500 max payout per clip."
+  ],
+  "minSeconds": 15,
+  "maxSeconds": 45,
+  "accent": "#B39DFF",
+  "requiredCaptionText": "Galaxy Z Fold8 Galaxy Z Fold8 Ultra",
+  "requiredHashtags": ["#Ad", "#ExploreGalaxy"],
+  "extraHashtags": ["#GalaxyZFold8", "#Samsung", "#foldablephone", "#tech"],
+  "bannedWords": ["apple", "iphone"],
+  "hooks": [
+    "Wait for the UNFOLD 👀",
+    "This phone folds in HALF",
+    "Your phone… but it's also a TABLET",
+    "Would you switch to a FOLDING phone?",
+    "POV: you open your phone like a BOOK",
+    "Watch this phone turn into a TABLET",
+    "One phone. Two SCREENS.",
+    "Okay this is actually COOL",
+    "Rate this phone 1–10 👇",
+    "Pocket size → TABLET size"
+  ],
+  "captionTemplates": [
+    "Fold or no fold? 👇 {required}",
+    "One phone, two screens 📱 {required}",
+    "Would you switch? Tell me 👇 {required}",
+    "Watch till it unfolds 👀 {required}"
+  ],
+  "variantsPerClip": 3
+}

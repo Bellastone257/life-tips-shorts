@@ -3,3 +3,6 @@ node_modules
 out
 product/out
 product/
+campaigns/*/footage/
+public/_footage/
+.whisper/

@@ -1,0 +1,50 @@
+name: Make campaign clips
+# Run it from GitHub: Actions → "Make campaign clips" → Run workflow → paste the campaign's Google Drive link.
+on:
+  workflow_dispatch:
+    inputs:
+      footage_url:
+        description: 'Google Drive folder (or file) link from the campaign''s "Reference materials"'
+        required: true
+      campaign:
+        description: 'Folder in campaigns/'
+        default: 'samsung-galaxy-foldable'
+      clips:
+        description: 'Optional: only these clip ids (space separated). Empty = all.'
+        default: ''
+permissions:
+  contents: write
+concurrency: {group: 'campaign-${{ inputs.campaign }}', cancel-in-progress: false}
+jobs:
+  clips:
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: {node-version: 22, cache: npm}
+      - run: sudo apt-get update && sudo apt-get install -y fonts-noto-color-emoji ffmpeg
+      - run: npm ci && pip install gdown
+      - name: Download the brand's footage
+        env: {URL: '${{ inputs.footage_url }}', C: '${{ inputs.campaign }}'}
+        run: |
+          mkdir -p "campaigns/$C/footage" && cd "campaigns/$C/footage"
+          if echo "$URL" | grep -q '/folders/'; then gdown --folder --remaining-ok "$URL"; else gdown --fuzzy "$URL"; fi
+          find . -type f | head -100
+      - uses: actions/cache@v4
+        with: {path: .whisper, key: whisper-1.7.5-base.en}
+      - name: Auto-captions (word timings)
+        run: node scripts/campaign/transcribe.mjs "${{ inputs.campaign }}"
+      - name: Plan clips
+        run: node scripts/campaign/plan.mjs "${{ inputs.campaign }}"
+      - name: Render all variants
+        env: {CLIPS: '${{ inputs.clips }}'}
+        run: node scripts/campaign/render.mjs "${{ inputs.campaign }}" $CLIPS
+      - name: Save the clip plan (so the next run reuses it)
+        run: |
+          git config user.name "clip-bot" && git config user.email "actions@users.noreply.github.com"
+          git add "campaigns/${{ inputs.campaign }}/clips" && git commit -m "Clip plan: ${{ inputs.campaign }}" && git pull --rebase && git push || echo "No new clips"
+      # Kept as a private download (Actions artifact), not a public release: this is the brand's footage.
+      - uses: actions/upload-artifact@v4
+        with: {name: '${{ inputs.campaign }}-videos', path: 'out/${{ inputs.campaign }}/', retention-days: 30}
+      - run: cat "out/${{ inputs.campaign }}/POSTING.md" >> "$GITHUB_STEP_SUMMARY"
