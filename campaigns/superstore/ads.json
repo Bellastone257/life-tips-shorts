@@ -1,0 +1,80 @@
+[
+  {
+    "id": "01-boutique",
+    "hook": "Still taking orders in your DMs? 😩",
+    "store": "Toko Sari", "slug": "tokosari", "category": "Fashion & accessories", "email": "sari@gmail.com",
+    "products": [
+      {"emoji": "👗", "name": "Dress Flora", "price": "$19.00", "bg": "#F9D5DC"},
+      {"emoji": "👜", "name": "Canvas Tote", "price": "$12.00", "bg": "#FBE3C4"},
+      {"emoji": "👕", "name": "Linen Shirt", "price": "$15.00", "bg": "#D3EEDD"},
+      {"emoji": "💍", "name": "Earrings", "price": "$7.00", "bg": "#E3DBF7"}
+    ],
+    "customer": "Maya", "order": "1× Dress Flora (M)", "total": "$19.00",
+    "caption": "My whole shop is ONE link now and orders come straight to WhatsApp 🛍️ Free, 0% commission. Link in bio: supersto.re"
+  },
+  {
+    "id": "02-bakery",
+    "hook": "How I take cake orders WITHOUT a website 🎂",
+    "store": "Lulu Bakes", "slug": "lulubakes", "category": "Cakes & cookies", "email": "lulu.bakes@gmail.com",
+    "products": [
+      {"emoji": "🎂", "name": "Birthday Cake", "price": "$35.00", "bg": "#FBE3C4"},
+      {"emoji": "🧁", "name": "Cupcakes x6", "price": "$14.00", "bg": "#F9D5DC"},
+      {"emoji": "🍪", "name": "Cookie Box", "price": "$10.00", "bg": "#EFE2D0"},
+      {"emoji": "🥐", "name": "Croissants x4", "price": "$9.00", "bg": "#FFF1C1"}
+    ],
+    "customer": "Daniel", "order": "1× Birthday Cake + 1× Cookie Box", "total": "$45.00",
+    "caption": "Home bakers: you don't need a website. One free link, orders land in WhatsApp 🎂 supersto.re (link in bio)"
+  },
+  {
+    "id": "03-jewelry",
+    "hook": "The FREE way to sell your handmade stuff",
+    "store": "Moon & Bead", "slug": "moonandbead", "category": "Handmade jewelry", "email": "moonbead@gmail.com",
+    "products": [
+      {"emoji": "📿", "name": "Bead Necklace", "price": "$18.00", "bg": "#E3DBF7"},
+      {"emoji": "💍", "name": "Silver Ring", "price": "$22.00", "bg": "#DDE7F5"},
+      {"emoji": "🌙", "name": "Moon Charm", "price": "$9.00", "bg": "#FFF1C1"},
+      {"emoji": "✨", "name": "Gift Set", "price": "$30.00", "bg": "#F9D5DC"}
+    ],
+    "customer": "Aisha", "order": "1× Gift Set", "total": "$30.00",
+    "caption": "Selling handmade? Make your free shop in one link, no commission, orders in WhatsApp ✨ supersto.re (link in bio)"
+  },
+  {
+    "id": "04-sneakers",
+    "hook": "Stop giving apps a CUT of every sale",
+    "store": "Kick Room", "slug": "kickroom", "category": "Sneakers & streetwear", "email": "kickroom@gmail.com",
+    "products": [
+      {"emoji": "👟", "name": "Runner 90", "price": "$85.00", "bg": "#DDE7F5"},
+      {"emoji": "🧢", "name": "Logo Cap", "price": "$20.00", "bg": "#D3EEDD"},
+      {"emoji": "🧦", "name": "Crew Socks", "price": "$8.00", "bg": "#FBE3C4"},
+      {"emoji": "🎒", "name": "Mini Backpack", "price": "$40.00", "bg": "#E3DBF7"}
+    ],
+    "customer": "Leo", "order": "1× Runner 90 (EU 42)", "total": "$85.00",
+    "caption": "0% commission, free shop, one link. Customers order straight into your WhatsApp 👟 supersto.re (link in bio)"
+  },
+  {
+    "id": "05-candles",
+    "hook": "Your Instagram bio needs THIS link",
+    "store": "Glow Studio", "slug": "glowstudio", "category": "Candles & home", "email": "glowstudio@gmail.com",
+    "products": [
+      {"emoji": "🕯️", "name": "Vanilla Candle", "price": "$16.00", "bg": "#FFF1C1"},
+      {"emoji": "🌸", "name": "Rose Candle", "price": "$16.00", "bg": "#F9D5DC"},
+      {"emoji": "🪔", "name": "Clay Holder", "price": "$11.00", "bg": "#EFE2D0"},
+      {"emoji": "🎁", "name": "Candle Trio", "price": "$40.00", "bg": "#D3EEDD"}
+    ],
+    "customer": "Emma", "order": "1× Candle Trio", "total": "$40.00",
+    "caption": "Put your whole shop in your bio. Free, 0% commission, orders come to WhatsApp 🕯️ supersto.re (link in bio)"
+  },
+  {
+    "id": "06-plants",
+    "hook": "Sell on WhatsApp like a REAL store 🌿",
+    "store": "Leafy Corner", "slug": "leafycorner", "category": "Plants & pots", "email": "leafycorner@gmail.com",
+    "products": [
+      {"emoji": "🪴", "name": "Monstera", "price": "$28.00", "bg": "#D3EEDD"},
+      {"emoji": "🌵", "name": "Cactus Trio", "price": "$15.00", "bg": "#EFE2D0"},
+      {"emoji": "🌱", "name": "Herb Kit", "price": "$12.00", "bg": "#E5F4D7"},
+      {"emoji": "🏺", "name": "Clay Pot", "price": "$10.00", "bg": "#FBE3C4"}
+    ],
+    "customer": "Nora", "order": "1× Monstera + 1× Clay Pot", "total": "$38.00",
+    "caption": "Small seller tip: a free one-link shop where orders arrive in WhatsApp 🌿 supersto.re (link in bio)"
+  }
+]
