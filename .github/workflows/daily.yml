@@ -4,7 +4,7 @@ on:
     branches: [main]
     paths: ['lessons/**']        # Claude pushes a new lesson every day -> this runs
   schedule:
-    - cron: '7 17 * * *'         # safety net: posts a queued lesson if one is waiting
+    - cron: '7 23 * * *'         # safety net: posts a queued lesson if the push trigger missed it
   workflow_dispatch: {}
 permissions:
   contents: write
@@ -31,6 +31,12 @@ jobs:
       - if: steps.next.outputs.id != ''
         uses: actions/upload-artifact@v4
         with: {name: 'lesson-${{ steps.next.outputs.id }}', path: 'out/${{ steps.next.outputs.id }}.mp4', retention-days: 30}
+      - name: Publish MP4 to the "videos" release (easy download link for Buffer)
+        if: steps.next.outputs.id != ''
+        env: {GH_TOKEN: '${{ github.token }}'}
+        run: |
+          gh release view videos >/dev/null 2>&1 || gh release create videos --title "Daily videos" --notes "Each day's MP4. Download and drop into Buffer for TikTok + Instagram."
+          gh release upload videos out/${{ steps.next.outputs.id }}.mp4 --clobber
       - name: Upload to YouTube
         if: steps.next.outputs.id != '' && env.YT_REFRESH_TOKEN != ''
         run: node scripts/upload-youtube.mjs ${{ steps.next.outputs.id }}
