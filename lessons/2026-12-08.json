@@ -1,0 +1,22 @@
+{
+  "id": "2026-12-08",
+  "format": "quiz",
+  "title": "Calm down in 1 minute? Try this breathing trick 🧠 #shorts #psychology",
+  "description": "Pause and guess before the answer! 👀\n\nCyclic sighing = two inhales through the nose, then one long slow exhale through the mouth. In a Stanford randomized trial (111 healthy adults, 5 minutes a day for a month), it improved mood more than mindfulness meditation and lowered breathing rate.\n\nSources:\n• Balban et al., Cell Reports Medicine (2023): https://pmc.ncbi.nlm.nih.gov/articles/PMC9873947/\n• Stanford Medicine: https://med.stanford.edu/news/insights/2023/02/cyclic-sighing-can-help-breathe-away-anxiety.html\n\nThis is general education, not medical advice.\n#psychology #anxiety #breathing #selfimprovement #mentalhealth",
+  "tags": ["psychology", "anxiety", "breathing", "stress", "self improvement", "mental health", "life tips", "shorts"],
+  "sources": [
+    {"name": "Balban et al., Cell Reports Medicine 2023", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9873947/"},
+    {"name": "Stanford Medicine", "url": "https://med.stanford.edu/news/insights/2023/02/cyclic-sighing-can-help-breathe-away-anxiety.html"}
+  ],
+  "theme": ["#FFE9D6", "#FFD3C2"],
+  "beats": [
+    {"type": "hook", "text": "Calm down in ONE minute? 😮", "seconds": 2},
+    {"type": "question", "label": "QUICK QUIZ", "question": "Which breath calms you down the most?", "answers": ["Fast deep breaths", "Two inhales, one LONG exhale", "Holding your breath"], "correct": 1, "seconds": 4},
+    {"type": "countdown"},
+    {"type": "reveal", "seconds": 2.5},
+    {"type": "say", "icon": "💨", "text": "It's called CYCLIC SIGHING", "mood": "happy", "seconds": 3.5},
+    {"type": "say", "icon": "🧠", "text": "In a Stanford study, 5 minutes a day boosted mood MORE than meditation", "mood": "neutral", "seconds": 5},
+    {"type": "timer", "text": "Try it NOW: breathe in through your nose... in AGAIN... then out s-l-o-w-l-y", "seconds": 7},
+    {"type": "outro", "text": "Follow for a new brain trick EVERY day 💜", "seconds": 3}
+  ]
+}

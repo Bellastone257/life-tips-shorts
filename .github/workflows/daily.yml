@@ -1,10 +1,14 @@
-name: Daily Mochi Short
+name: Render & upload lesson
 on:
+  push:
+    branches: [main]
+    paths: ['lessons/**']        # Claude pushes a new lesson every day -> this runs
   schedule:
-    - cron: '7 16 * * *'   # every day 16:07 UTC (~11am US East, 5pm Europe) - good Shorts window
+    - cron: '7 17 * * *'         # safety net: posts a queued lesson if one is waiting
   workflow_dispatch: {}
 permissions:
   contents: write
+concurrency: {group: post, cancel-in-progress: false}
 jobs:
   post:
     runs-on: ubuntu-latest
@@ -20,17 +24,21 @@ jobs:
       - run: sudo apt-get update && sudo apt-get install -y fonts-noto-color-emoji
       - run: npm ci
       - id: next
-        run: echo "id=$(node scripts/next-episode.mjs)" >> "$GITHUB_OUTPUT"
-      - run: node scripts/render.mjs ${{ steps.next.outputs.id }}
-      - uses: actions/upload-artifact@v4
-        with: {name: 'episode-${{ steps.next.outputs.id }}', path: 'out/${{ steps.next.outputs.id }}.mp4', retention-days: 30}
+        run: |
+          if id=$(node scripts/next-lesson.mjs); then echo "id=$id" >> "$GITHUB_OUTPUT"; else echo "Nothing new to post"; fi
+      - if: steps.next.outputs.id != ''
+        run: node scripts/render.mjs ${{ steps.next.outputs.id }}
+      - if: steps.next.outputs.id != ''
+        uses: actions/upload-artifact@v4
+        with: {name: 'lesson-${{ steps.next.outputs.id }}', path: 'out/${{ steps.next.outputs.id }}.mp4', retention-days: 30}
       - name: Upload to YouTube
-        if: ${{ env.YT_REFRESH_TOKEN != '' }}
+        if: steps.next.outputs.id != '' && env.YT_REFRESH_TOKEN != ''
         run: node scripts/upload-youtube.mjs ${{ steps.next.outputs.id }}
       - name: Record as posted
+        if: steps.next.outputs.id != ''
         run: |
           if [ -z "$YT_REFRESH_TOKEN" ]; then
             node -e "const fs=require('fs');const p=fs.existsSync('posted.json')?JSON.parse(fs.readFileSync('posted.json')):[];p.push({id:'${{ steps.next.outputs.id }}',youtube:null,date:new Date().toISOString()});fs.writeFileSync('posted.json',JSON.stringify(p,null,2)+'\n')"
           fi
-          git config user.name "mochi-bot" && git config user.email "actions@users.noreply.github.com"
-          git add posted.json && git commit -m "Posted episode ${{ steps.next.outputs.id }}" && git push
+          git config user.name "lesson-bot" && git config user.email "actions@users.noreply.github.com"
+          git add posted.json && git commit -m "Posted ${{ steps.next.outputs.id }}" && git pull --rebase && git push

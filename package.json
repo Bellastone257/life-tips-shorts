@@ -6,7 +6,7 @@
   "scripts": {
     "studio": "remotion studio",
     "render": "node scripts/render.mjs",
-    "next": "node scripts/next-episode.mjs",
+    "next": "node scripts/next-lesson.mjs",
     "audio": "node scripts/make-audio.mjs"
   },
   "keywords": [],
