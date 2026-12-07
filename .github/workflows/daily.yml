@@ -1,4 +1,4 @@
-name: Render & upload lesson  # posts via Buffer
+name: Render & upload lesson
 on:
   push:
     branches: [main]
