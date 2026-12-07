@@ -2,7 +2,7 @@ name: Render & upload lesson
 on:
   push:
     branches: [main]
-    paths: ['lessons/**']        # Claude pushes a new lesson every day -> this runs
+    paths: ['lessons/**', '.github/workflows/**']   # Claude pushes a new lesson every day -> this runs
   schedule:
     - cron: '7 23 * * *'         # safety net: posts a queued lesson if the push trigger missed it
   workflow_dispatch: {}
