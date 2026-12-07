@@ -1,0 +1,22 @@
+{
+  "id": "2026-12-07",
+  "format": "myth",
+  "title": "Does venting your anger actually help? 😤 Myth or fact #shorts #psychology",
+  "description": "Pause and guess before the answer! 👀\n\nA 2024 review of 154 studies (10,189 people) found that venting and other activities that pump you up, like hitting a bag or going for a run, did not reduce anger. What worked were activities that calm your body down: slow breathing, mindfulness, meditation, relaxation.\n\nSources:\n• Kjærvik & Bushman, Clinical Psychology Review (2024): https://doi.org/10.1016/j.cpr.2024.102414\n• Ohio State University: https://news.osu.edu/breathe-dont-vent-turning-down-the-heat-is-key-to-managing-anger/\n\nGeneral education, not medical advice.\n#psychology #anger #mentalhealth #selfimprovement #lifetips",
+  "tags": ["psychology", "anger", "mental health", "self improvement", "life tips", "shorts", "mythorfact"],
+  "sources": [
+    {"name": "Kjærvik & Bushman, Clinical Psychology Review 2024", "url": "https://doi.org/10.1016/j.cpr.2024.102414"},
+    {"name": "Ohio State University", "url": "https://news.osu.edu/breathe-dont-vent-turning-down-the-heat-is-key-to-managing-anger/"}
+  ],
+  "theme": ["#FFE3E3", "#FFD0C8"],
+  "beats": [
+    {"type": "hook", "text": "Punching a pillow when you're ANGRY? 😤", "seconds": 2},
+    {"type": "question", "label": "MYTH or FACT?", "question": "Letting your anger out (yelling, hitting a pillow) makes it go away", "answers": ["MYTH", "FACT"], "correct": 0, "seconds": 4},
+    {"type": "countdown"},
+    {"type": "reveal", "seconds": 2.5},
+    {"type": "say", "icon": "📚", "text": "A review of 154 studies: venting did NOT reduce anger", "mood": "shocked", "seconds": 4.5},
+    {"type": "say", "icon": "🧘", "text": "What works? Things that CALM your body down", "mood": "happy", "seconds": 3.5},
+    {"type": "timer", "text": "Next time you're angry: SLOW breaths and count to 10", "seconds": 6},
+    {"type": "outro", "text": "Follow for a new brain trick EVERY day 💜", "seconds": 3}
+  ]
+}
