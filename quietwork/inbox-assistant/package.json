@@ -1,0 +1,25 @@
+{
+  "name": "quietwork-inbox-assistant",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Quietwork: AI inbox triage and draft replies for agency mailboxes (Gmail and Outlook).",
+  "type": "module",
+  "engines": {
+    "node": ">=22.18"
+  },
+  "scripts": {
+    "run": "node src/cli.ts run",
+    "dry-run": "node src/cli.ts run --dry-run",
+    "test": "node --test \"test/**/*.test.ts\"",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.18.0",
+    "googleapis": "^191.0.0",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.11",
+    "typescript": "^7.0.2"
+  }
+}

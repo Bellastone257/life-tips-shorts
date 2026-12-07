@@ -1,0 +1,20 @@
+{
+  "clientId": "example-agency",
+  "agencyName": "Exemple Studio",
+  "description": "Exemple Studio is a 12-person digital marketing agency in Paris. It runs SEO, Google Ads and Meta Ads campaigns and builds websites for small and mid-sized businesses.",
+  "replyLanguage": "French",
+  "tone": "warm, concise, professional; use vous; no exclamation marks",
+  "signature": "Bien à vous,\nL'équipe Exemple Studio\n01 00 00 00 00",
+  "knowledge": [
+    "Office hours: Monday to Friday, 9:30 to 18:30.",
+    "New projects start with a free 30-minute discovery call, booked by the account team.",
+    "Monthly performance reports are sent in the first week of each month.",
+    "Quotes are always prepared by an account manager; never give prices by email."
+  ],
+  "draftCategories": ["client_request", "new_lead", "scheduling"],
+  "provider": { "type": "gmail", "user": "me" },
+  "labelPrefix": "Quietwork",
+  "lookbackDays": 7,
+  "model": "claude-opus-5-5",
+  "effort": "medium"
+}

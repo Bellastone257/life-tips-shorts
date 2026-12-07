@@ -1,0 +1,5 @@
+node_modules/
+state/
+logs/
+.env
+clients/*.local.json
