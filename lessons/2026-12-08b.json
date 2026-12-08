@@ -1,0 +1,22 @@
+{
+  "id": "2026-12-08b",
+  "format": "which",
+  "title": "Which one would YOU pick to feel better? 🤔 #shorts #psychology",
+  "description": "Comment your letter! 👇\n\nThe largest analysis of wellbeing interventions so far (183 randomized trials, 22,811 adults, published January 2026) found that mindfulness, compassion practices, positive psychology exercises (like gratitude), yoga and exercise all improved wellbeing by a similar, moderate amount. The biggest effect came from combining exercise with a psychological practice.\n\nSources:\n• Wilkie et al., Nature Human Behaviour (2026): https://doi.org/10.1038/s41562-025-02369-1\n• Swansea University: https://www.swansea.ac.uk/press-office/news-events/news/2026/01/largest-analysis-of-wellbeing-interventions-shows-multiple-routes-to-better-mental-health.php\n\nGeneral education, not medical advice.\n#psychology #wellbeing #mentalhealth #selfimprovement #lifetips",
+  "tags": ["psychology", "wellbeing", "mental health", "self improvement", "life tips", "shorts", "gratitude"],
+  "sources": [
+    {"name": "Wilkie et al., Nature Human Behaviour 2026", "url": "https://doi.org/10.1038/s41562-025-02369-1"},
+    {"name": "Swansea University", "url": "https://www.swansea.ac.uk/press-office/news-events/news/2026/01/largest-analysis-of-wellbeing-interventions-shows-multiple-routes-to-better-mental-health.php"}
+  ],
+  "theme": ["#E3F4FF", "#D3E8FF"],
+  "beats": [
+    {"type": "hook", "text": "Which one would YOU pick? 🤔", "seconds": 2},
+    {"type": "question", "label": "WHICH ONE ARE YOU?", "question": "To feel better, I'd rather…", "answers": ["Go for a walk", "Write what I'm grateful for", "Meditate", "Do yoga"], "seconds": 5},
+    {"type": "countdown"},
+    {"type": "say", "icon": "📚", "text": "The BIGGEST review yet (183 trials): they ALL helped about the same", "mood": "shocked", "seconds": 4.5},
+    {"type": "say", "icon": "✅", "text": "So pick the one you'll ACTUALLY do", "mood": "happy", "seconds": 4},
+    {"type": "say", "icon": "🏃", "text": "Strongest combo? MOVE your body plus a mind exercise", "mood": "neutral", "seconds": 4.5},
+    {"type": "timer", "text": "Try it: a 10-minute walk while you think of 3 GOOD things", "seconds": 6},
+    {"type": "outro", "text": "Comment your letter 👇 and follow for more 💜", "seconds": 3}
+  ]
+}
