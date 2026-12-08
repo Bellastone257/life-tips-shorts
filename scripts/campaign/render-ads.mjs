@@ -5,7 +5,7 @@ import fs from 'node:fs';
 
 const [slug = 'superstore', only] = process.argv.slice(2);
 const ads = JSON.parse(fs.readFileSync(`campaigns/${slug}/ads.json`, 'utf8'));
-const comp = {superstore: 'SuperstoreAd'}[slug] ?? 'Edit';
+const comp = {superstore: 'SuperstoreAd', life: 'Montage'}[slug] ?? 'Edit';
 const tags = {superstore: '#ad #smallbusiness #onlinestore #sellonline #whatsappbusiness'}[slug];
 const dir = `out/campaigns/${slug}`;
 fs.mkdirSync(dir, {recursive: true});

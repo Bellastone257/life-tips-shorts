@@ -1,0 +1,311 @@
+[
+  {
+    "id": "01-boulangerie",
+    "hook": "À Gaza, cette boulangerie nourrit des FAMILLES 🍞",
+    "shots": [
+      {
+        "src": "_clips/life/pain03.mp4",
+        "from": 0,
+        "dur": 3
+      },
+      {
+        "src": "_clips/life/pain05.mp4",
+        "from": 11.75,
+        "dur": 3
+      },
+      {
+        "src": "_clips/life/pain06.mp4",
+        "from": 13,
+        "dur": 3.5
+      },
+      {
+        "src": "_clips/life/pain06.mp4",
+        "from": 26.3,
+        "dur": 3
+      },
+      {
+        "src": "_clips/life/pain02.mp4",
+        "from": 30.9,
+        "dur": 3
+      },
+      {
+        "src": "_clips/life/pain05.mp4",
+        "from": 35,
+        "dur": 3.5
+      },
+      {
+        "src": "_clips/life/pain01.mp4",
+        "from": 54,
+        "dur": 3.5
+      },
+      {
+        "src": "_clips/life/pain03.mp4",
+        "from": 30,
+        "dur": 3.5
+      },
+      {
+        "src": "_clips/life/pain06.mp4",
+        "from": 52.6,
+        "dur": 3.5
+      },
+      {
+        "src": "_clips/life/pain01.mp4",
+        "from": 67.6,
+        "dur": 4
+      }
+    ],
+    "lines": [
+      {
+        "at": 3,
+        "text": "La pâte est préparée sur place"
+      },
+      {
+        "at": 9.5,
+        "text": "puis le pain est cuit au four"
+      },
+      {
+        "at": 15.5,
+        "text": "et distribué aux familles"
+      },
+      {
+        "at": 22.5,
+        "text": "Une boulangerie HUMANITAIRE de LIFE"
+      }
+    ],
+    "caption": "Une boulangerie humanitaire à Gaza : le pain est préparé, cuit puis distribué aux familles 🍞 Une action de @life_ong\n\nPour soutenir : life-ong.org/urgence-palestine\n\n#UrgenceGaza #LIFEONG",
+    "end": {
+      "title": "Une action de l'ONG LIFE ❤️",
+      "sub": "Soutenir : life-ong.org/urgence-palestine"
+    },
+    "music": "calm.wav",
+    "sourceVolume": 0
+  },
+  {
+    "id": "02-eau",
+    "hook": "Ce camion apporte de l'EAU aux familles de Gaza 💧",
+    "shots": [
+      {
+        "src": "_clips/life/eau07.mp4",
+        "from": 22.5,
+        "dur": 4
+      },
+      {
+        "src": "_clips/life/eau01.mp4",
+        "from": 35,
+        "dur": 3.5
+      },
+      {
+        "src": "_clips/life/eau02.mp4",
+        "from": 22.3,
+        "dur": 3
+      },
+      {
+        "src": "_clips/life/eau04.mp4",
+        "from": 35,
+        "dur": 3.5
+      },
+      {
+        "src": "_clips/life/eau09.mp4",
+        "from": 45,
+        "dur": 3.5
+      },
+      {
+        "src": "_clips/life/eau04.mp4",
+        "from": 11.7,
+        "dur": 3.5
+      },
+      {
+        "src": "_clips/life/eau09.mp4",
+        "from": 60,
+        "dur": 3.5
+      },
+      {
+        "src": "_clips/life/eau09.mp4",
+        "from": 75,
+        "dur": 3.5
+      },
+      {
+        "src": "_clips/life/eau01.mp4",
+        "from": 47,
+        "dur": 4
+      }
+    ],
+    "lines": [
+      {
+        "at": 3,
+        "text": "Le camion de LIFE arrive dans le quartier"
+      },
+      {
+        "at": 7.5,
+        "text": "Les familles remplissent leurs bidons"
+      },
+      {
+        "at": 14,
+        "text": "Petits et grands viennent chercher de l'eau"
+      },
+      {
+        "at": 21,
+        "text": "L'EAU, un besoin essentiel"
+      }
+    ],
+    "caption": "Distribution d'eau à Gaza : le camion de LIFE arrive et les familles remplissent leurs bidons 💧 Une action de @life_ong\n\nPour soutenir : life-ong.org/urgence-palestine\n\n#UrgenceGaza #LIFEONG",
+    "end": {
+      "title": "Une action de l'ONG LIFE ❤️",
+      "sub": "Soutenir : life-ong.org/urgence-palestine"
+    },
+    "music": "calm.wav",
+    "sourceVolume": 0
+  },
+  {
+    "id": "03-repas-chauds",
+    "hook": "Des repas CHAUDS préparés pour les familles de Gaza 🍲",
+    "shots": [
+      {
+        "src": "_clips/life/repas04.mp4",
+        "from": 14.6,
+        "dur": 3
+      },
+      {
+        "src": "_clips/life/repas01.mp4",
+        "from": 8.5,
+        "dur": 3
+      },
+      {
+        "src": "_clips/life/repas02.mp4",
+        "from": 54,
+        "dur": 3
+      },
+      {
+        "src": "_clips/life/repas04.mp4",
+        "from": 29,
+        "dur": 3
+      },
+      {
+        "src": "_clips/life/repas06.mp4",
+        "from": 71.3,
+        "dur": 3.5
+      },
+      {
+        "src": "_clips/life/repas04.mp4",
+        "from": 58.3,
+        "dur": 3.5
+      },
+      {
+        "src": "_clips/life/repas05.mp4",
+        "from": 48,
+        "dur": 3.5
+      },
+      {
+        "src": "_clips/life/repas10.mp4",
+        "from": 18,
+        "dur": 3.5
+      },
+      {
+        "src": "_clips/life/repas11.mp4",
+        "from": 48,
+        "dur": 4
+      }
+    ],
+    "lines": [
+      {
+        "at": 3,
+        "text": "En cuisine, les équipes préparent les repas"
+      },
+      {
+        "at": 9,
+        "text": "Tout est cuisiné sur place"
+      },
+      {
+        "at": 12,
+        "text": "puis distribués aux familles"
+      },
+      {
+        "at": 19,
+        "text": "Un repas chaud, un vrai moment de RÉPIT"
+      }
+    ],
+    "caption": "Des repas chauds cuisinés puis distribués aux familles de Gaza 🍲 Une action de @life_ong\n\nPour soutenir : life-ong.org/urgence-palestine\n\n#UrgenceGaza #LIFEONG",
+    "end": {
+      "title": "Une action de l'ONG LIFE ❤️",
+      "sub": "Soutenir : life-ong.org/urgence-palestine"
+    },
+    "music": "calm.wav",
+    "sourceVolume": 0
+  },
+  {
+    "id": "04-quatre-actions",
+    "hook": "4 actions de LIFE à Gaza en 30 SECONDES",
+    "shots": [
+      {
+        "src": "_clips/life/eau07.mp4",
+        "from": 22.5,
+        "dur": 3
+      },
+      {
+        "src": "_clips/life/eau04.mp4",
+        "from": 35,
+        "dur": 3.5
+      },
+      {
+        "src": "_clips/life/pain06.mp4",
+        "from": 26.3,
+        "dur": 3
+      },
+      {
+        "src": "_clips/life/pain01.mp4",
+        "from": 54,
+        "dur": 3.5
+      },
+      {
+        "src": "_clips/life/repas02.mp4",
+        "from": 54,
+        "dur": 3
+      },
+      {
+        "src": "_clips/life/repas06.mp4",
+        "from": 71.3,
+        "dur": 3.5
+      },
+      {
+        "src": "_clips/life/repas03.mp4",
+        "from": 0,
+        "dur": 3
+      },
+      {
+        "src": "_clips/life/repas03.mp4",
+        "from": 37,
+        "dur": 3
+      },
+      {
+        "src": "_clips/life/repas03.mp4",
+        "from": 74,
+        "dur": 4.5
+      }
+    ],
+    "lines": [
+      {
+        "at": 0,
+        "text": "1. Distribution d'EAU"
+      },
+      {
+        "at": 6.5,
+        "text": "2. Boulangerie HUMANITAIRE"
+      },
+      {
+        "at": 13,
+        "text": "3. Repas CHAUDS"
+      },
+      {
+        "at": 19.5,
+        "text": "4. Distributions ALIMENTAIRES"
+      }
+    ],
+    "caption": "Eau, pain, repas chauds, colis alimentaires : 4 actions de LIFE à Gaza ❤️ Une action de @life_ong\n\nPour soutenir : life-ong.org/urgence-palestine\n\n#UrgenceGaza #LIFEONG",
+    "end": {
+      "title": "Une action de l'ONG LIFE ❤️",
+      "sub": "Soutenir : life-ong.org/urgence-palestine"
+    },
+    "music": "calm.wav",
+    "sourceVolume": 0
+  }
+]

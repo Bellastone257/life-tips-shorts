@@ -11,6 +11,9 @@ import superstoreAds from '../campaigns/superstore/ads.json';
 import {EditVideo, editFrames} from './edit/EditVideo';
 import type {EditProps} from './edit/EditVideo';
 import samsungAds from '../campaigns/samsung/ads.json';
+import {MontageVideo, montageFrames} from './edit/MontageVideo';
+import type {MontageProps} from './edit/MontageVideo';
+import lifeAds from '../campaigns/life/ads.json';
 import sample from '../lessons/2026-12-08.json';
 
 export const Root: React.FC = () => (
@@ -55,6 +58,16 @@ export const Root: React.FC = () => (
     durationInFrames={450}
     defaultProps={samsungAds[0] as unknown as EditProps}
     calculateMetadata={({props}) => ({durationInFrames: editFrames(props as unknown as EditProps)})}
+  />
+  <Composition
+    id="Montage"
+    component={MontageVideo as unknown as React.FC<Record<string, unknown>>}
+    width={1080}
+    height={1920}
+    fps={30}
+    durationInFrames={900}
+    defaultProps={lifeAds[0] as unknown as MontageProps}
+    calculateMetadata={({props}) => ({durationInFrames: montageFrames(props as unknown as MontageProps)})}
   />
   </>
 );
