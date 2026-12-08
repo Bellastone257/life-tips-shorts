@@ -22,7 +22,7 @@ const mmss = (ms) => `${String(Math.floor(ms / 60000)).padStart(2, '0')}:${Strin
 function download(url, out) {
   fs.mkdirSync(path.dirname(out), {recursive: true});
   const drive = url.match(/drive\.google\.com\/(?:file\/d\/|open\?id=|uc\?id=)([\w-]+)/);
-  if (drive) return sh('gdown', ['--fuzzy', url, '-O', out]);
+  if (drive) return sh('gdown', [url, '-O', out]);
   if (/youtube\.com|youtu\.be|tiktok\.com|instagram\.com|twitch\.tv|x\.com|twitter\.com|kick\.com/.test(url)) {
     return sh('yt-dlp', ['-f', 'bv*[height<=1080][ext=mp4]+ba[ext=m4a]/b[height<=1080]/b', '--merge-output-format', 'mp4', '-o', out, url]);
   }

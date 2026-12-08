@@ -1,0 +1,94 @@
+[
+  {
+    "id": "01-pocket-a",
+    "segments": [
+      {
+        "src": "_clips/samsung/brand1.mp4",
+        "from": 0,
+        "to": 15
+      }
+    ],
+    "hook": "Wait… that's a FOLDABLE in his pocket?",
+    "caption": "Okay I did not expect it to just slide in like that. Galaxy Z Fold8 Ultra #Ad #ExploreGalaxy"
+  },
+  {
+    "id": "02-pocket-b",
+    "segments": [
+      {
+        "src": "_clips/samsung/brand1.mp4",
+        "from": 0,
+        "to": 15
+      }
+    ],
+    "hook": "The Galaxy difference you can't UNSEE",
+    "caption": "Somehow Galaxy made me pick a side. Galaxy Z Fold8 Ultra #Ad #ExploreGalaxy"
+  },
+  {
+    "id": "03-questions-a",
+    "segments": [
+      {
+        "src": "_clips/samsung/brand2.mp4",
+        "from": 0,
+        "to": 15
+      }
+    ],
+    "hook": "POV: you thought all foldables were the same, then you saw GALAXY",
+    "hookY": 1380,
+    "caption": "Well, there goes my \"they're all the same\" argument. Galaxy Z Fold8 Ultra #Ad #ExploreGalaxy"
+  },
+  {
+    "id": "04-questions-b",
+    "segments": [
+      {
+        "src": "_clips/samsung/brand2.mp4",
+        "from": 0,
+        "to": 15
+      }
+    ],
+    "hook": "Every question you've had about foldables 👀",
+    "hookY": 1380,
+    "caption": "Is it durable? Is it heavy? Galaxy Z Fold8 Ultra answers it. #Ad #ExploreGalaxy"
+  },
+  {
+    "id": "05-built",
+    "segments": [
+      {
+        "src": "_clips/samsung/brand3.mp4",
+        "from": 0,
+        "to": 23.1
+      }
+    ],
+    "hook": "Level 1 foldable vs level 100 GALAXY",
+    "caption": "My official review: oh, wait. Galaxy Z Fold8 #Ad #ExploreGalaxy"
+  },
+  {
+    "id": "06-lightest",
+    "segments": [
+      {
+        "src": "_clips/samsung/brand4.mp4",
+        "from": 0,
+        "to": 22.3
+      }
+    ],
+    "hook": "Other foldables: tries its best. GALAXY:",
+    "caption": "I thought this would be a closer comparison. The Galaxy Z Fold8 had other plans. #Ad #ExploreGalaxy"
+  },
+  {
+    "id": "07-combo-questions-answer",
+    "segments": [
+      {
+        "src": "_clips/samsung/brand2.mp4",
+        "from": 0,
+        "to": 13
+      },
+      {
+        "src": "_clips/samsung/brand1.mp4",
+        "from": 0,
+        "to": 15
+      }
+    ],
+    "hook": "Is it heavy? Is it durable? Watch the GALAXY answer",
+    "hookY": 1380,
+    "caption": "Asked every foldable question, then watched the answer. Galaxy Z Fold8 Ultra #Ad #ExploreGalaxy"
+  }
+]

@@ -5,8 +5,8 @@ import fs from 'node:fs';
 
 const [slug = 'superstore', only] = process.argv.slice(2);
 const ads = JSON.parse(fs.readFileSync(`campaigns/${slug}/ads.json`, 'utf8'));
-const comp = {superstore: 'SuperstoreAd'}[slug];
-const tags = {superstore: '#ad #smallbusiness #onlinestore #sellonline #whatsappbusiness'}[slug] ?? '#ad';
+const comp = {superstore: 'SuperstoreAd'}[slug] ?? 'Edit';
+const tags = {superstore: '#ad #smallbusiness #onlinestore #sellonline #whatsappbusiness'}[slug];
 const dir = `out/campaigns/${slug}`;
 fs.mkdirSync(dir, {recursive: true});
 for (const ad of ads.filter((a) => !only || a.id === only)) {
@@ -14,6 +14,6 @@ for (const ad of ads.filter((a) => !only || a.id === only)) {
   const a = ['remotion', 'render', 'src/index.ts', comp, `${dir}/${ad.id}.mp4`, `--props=${dir}/${ad.id}.props.json`, '--log=error'];
   if (process.env.BROWSER_EXECUTABLE) a.push(`--browser-executable=${process.env.BROWSER_EXECUTABLE}`);
   execFileSync('npx', a, {stdio: 'inherit'});
-  fs.writeFileSync(`${dir}/${ad.id}.txt`, `#ad ${ad.caption}\n\n${tags.replace('#ad ', '')}\n`);
+  fs.writeFileSync(`${dir}/${ad.id}.txt`, tags ? `#ad ${ad.caption}\n\n${tags.replace('#ad ', '')}\n` : `${ad.caption}\n`);
   console.log(`✓ ${dir}/${ad.id}.mp4`);
 }
