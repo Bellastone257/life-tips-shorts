@@ -2,7 +2,7 @@ name: Post campaign videos (Buffer)
 on:
   push:
     branches: [main, claude/dreamy-hawking-lrlanw]
-    paths: ['campaigns/post-queue.json', 'scripts/campaign/post-queue.mjs', '.github/workflows/post-queue.yml']
+    paths: ['campaigns/post-queue.json', 'posts/**', 'scripts/campaign/post-queue.mjs', '.github/workflows/post-queue.yml']
   workflow_dispatch: {}
 permissions:
   contents: write
@@ -16,6 +16,13 @@ jobs:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
         with: {node-version: 22}
+      - name: Upload queued videos to the "clips-ready" release (public link for Buffer)
+        env: {GH_TOKEN: '${{ github.token }}'}
+        run: |
+          ls posts/*.mp4 >/dev/null 2>&1 || exit 0
+          gh release view clips-ready >/dev/null 2>&1 || gh release create clips-ready --title "Campaign videos" --notes "Videos posted through Buffer"
+          for f in posts/*.mp4; do gh release view clips-ready --json assets --jq '.assets[].name' | grep -qx "$(basename $f)" || gh release upload clips-ready "$f"; done
+          sleep 15
       - run: node scripts/campaign/post-queue.mjs
       - if: always()
         run: |

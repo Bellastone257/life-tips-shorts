@@ -1,6 +1,6 @@
 // Posts every entry of campaigns/post-queue.json that isn't in campaigns/post-log.json yet, through Buffer.
 // Entry: {"key": "life/01-boulangerie@instagram", "service": "instagram", "channel": "optional exact Buffer name",
-//         "video": "https://.../file.mp4", "caption": "...", "at": "optional ISO time"}
+//         "file": "posts/<name>.mp4" (or "video": a public URL), "caption": "...", "at": "optional ISO time"}
 // Also writes campaigns/buffer-channels.json (which channels are connected). Env: BUFFER_API_KEY
 import fs from 'node:fs';
 const read = (p, d) => (fs.existsSync(p) ? JSON.parse(fs.readFileSync(p, 'utf8')) : d);
@@ -31,7 +31,9 @@ const meta = (e, service) => ({
   tiktok: {tiktok: {}},
   youtube: {youtube: {title: e.caption.split('\n')[0].replace(/#\S+/g, '').trim().slice(0, 95), categoryId: '29', madeForKids: false, privacy: 'public', type: 'short'}},
 })[service];
+const repo = process.env.GITHUB_REPOSITORY ?? 'Bellastone257/life-tips-shorts';
 for (const e of queue.filter((q) => !done.has(q.key))) {
+  if (e.file) e.video = `https://github.com/${repo}/releases/download/clips-ready/${e.file.split('/').pop()}`;
   const ch = channels.find((c) => (e.channel ? c.name === e.channel : c.service === e.service) && (!e.service || c.service === e.service));
   const entry = {key: e.key, date: new Date().toISOString(), channel: ch?.name};
   if (!ch) { entry.error = `no ${e.service} channel${e.channel ? ' named ' + e.channel : ''} in Buffer`; }
