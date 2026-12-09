@@ -1,0 +1,20 @@
+{
+  "id": "2026-12-09",
+  "format": "try",
+  "title": "Anxious? You don't need a HARD workout 😮 Try this #shorts #psychology",
+  "description": "Do it with Lia right now! 🚶\n\nA 2026 umbrella review in the British Journal of Sports Medicine pooled 81 meta-analyses (1,079 studies, about 79,500 people). Exercise reduced symptoms of depression and anxiety. For anxiety, shorter and lower-intensity programs were linked to the biggest reductions; for depression, group and supervised exercise did best. Exercise isn't a cure-all; talk to a professional if you're struggling.\n\nSources:\n• Munro et al., British Journal of Sports Medicine (2026): https://pubmed.ncbi.nlm.nih.gov/41667154/\n• James Cook University: https://www.jcu.edu.au/news/releases/2026/february/exercise-is-a-powerful-tool-against-depression-and-anxiety\n\nGeneral education, not medical advice.\n#psychology #anxiety #exercise #mentalhealth #selfimprovement",
+  "tags": ["psychology", "anxiety", "exercise", "mental health", "self improvement", "shorts", "life tips"],
+  "sources": [
+    {"name": "Munro et al., British Journal of Sports Medicine 2026", "url": "https://pubmed.ncbi.nlm.nih.gov/41667154/"},
+    {"name": "James Cook University", "url": "https://www.jcu.edu.au/news/releases/2026/february/exercise-is-a-powerful-tool-against-depression-and-anxiety"}
+  ],
+  "theme": ["#E6F8EE", "#D2F0E0"],
+  "beats": [
+    {"type": "hook", "text": "Anxious? You don't need a HARD workout 😮", "seconds": 2.2},
+    {"type": "say", "icon": "📚", "text": "A 2026 review of 1,000+ studies: exercise eased ANXIETY and low mood", "mood": "shocked", "seconds": 4.5},
+    {"type": "say", "icon": "🚶", "text": "For anxiety, LIGHTER exercise was linked to the biggest drop", "mood": "happy", "seconds": 4.5},
+    {"type": "say", "icon": "🤝", "text": "For low mood? Moving WITH other people helped most", "mood": "neutral", "seconds": 4},
+    {"type": "timer", "text": "Try it NOW: march on the spot and swing your arms!", "seconds": 10},
+    {"type": "outro", "text": "Feel better? Follow for a new brain trick EVERY day 💜", "seconds": 3}
+  ]
+}
