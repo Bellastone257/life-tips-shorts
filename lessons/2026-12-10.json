@@ -1,0 +1,22 @@
+{
+  "id": "2026-12-10",
+  "format": "quiz",
+  "title": "What REALLY hurts students' grades? 📚 Quick quiz #shorts #psychology",
+  "description": "Pause and guess before the answer! 👀\n\nIn a survey of 65,950 students at 97 US colleges (PLOS One, 2026), 45.4% said procrastination hurt their academic performance, more than stress (36.6%). The data are self-reported. A simple fix with strong evidence: \"if-then\" plans. A meta-analysis of 94 studies found they make people more likely to reach their goals.\n\nSources:\n• Shatz, PLOS One (2026): https://doi.org/10.1371/journal.pone.0338956\n• Times Higher Education: https://www.timeshighereducation.com/news/procrastination-biggest-issue-harming-students-performance\n• Gollwitzer & Sheeran (2006), Advances in Experimental Social Psychology, 38\n\n#psychology #procrastination #studytips #productivity #selfimprovement",
+  "tags": ["psychology", "procrastination", "study tips", "productivity", "self improvement", "shorts", "students"],
+  "sources": [
+    {"name": "Shatz, PLOS One 2026", "url": "https://doi.org/10.1371/journal.pone.0338956"},
+    {"name": "Times Higher Education", "url": "https://www.timeshighereducation.com/news/procrastination-biggest-issue-harming-students-performance"}
+  ],
+  "theme": ["#FFF4D6", "#FFE6B8"],
+  "beats": [
+    {"type": "hook", "text": "What's REALLY hurting students' grades? 📚", "seconds": 2.2},
+    {"type": "question", "label": "QUICK QUIZ", "question": "66,000 students were asked: what hurt your grades the MOST?", "answers": ["Stress", "Procrastination", "Money worries"], "correct": 1, "seconds": 4.5},
+    {"type": "countdown"},
+    {"type": "reveal", "seconds": 2.5},
+    {"type": "say", "icon": "😮", "text": "45% named PROCRASTINATION, more than stress (37%)", "mood": "shocked", "seconds": 4.5},
+    {"type": "say", "icon": "🧠", "text": "The fix: an IF-THEN plan. In 94 studies it helped people reach their goals", "mood": "neutral", "seconds": 5},
+    {"type": "timer", "text": "Try it: \"IF I sit at my desk, THEN I start for just 2 minutes\"", "seconds": 7},
+    {"type": "outro", "text": "Follow for a new brain trick EVERY day 💜", "seconds": 3}
+  ]
+}
