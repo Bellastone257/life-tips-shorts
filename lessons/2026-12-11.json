@@ -1,0 +1,23 @@
+{
+  "id": "2026-12-11",
+  "format": "myth",
+  "title": "Can an AI chatbot cure loneliness? 🤖 Myth or fact #shorts #psychology",
+  "description": "Pause and guess before the answer! 👀\n\nIn a randomized UBC study (Journal of Experimental Social Psychology, 2026), 296 first-semester students spent two weeks either texting a random classmate, chatting with a supportive AI, or writing a short daily journal. Only the students texting a real person felt less lonely. The chatbot lifted negative mood more than journaling, but not loneliness. The researchers note this doesn't show chatbots make people lonelier, and results could differ for isolated groups.\n\nSources:\n• UBC News: https://news.ubc.ca/2026/04/texting-with-a-stranger-beats-a-chatbot-at-easing-loneliness/\n• UBC Psychology: https://psych.ubc.ca/news/texting-with-a-stranger-beats-a-chatbot-at-easing-loneliness/\n\n#psychology #loneliness #friendship #mentalhealth #ai",
+  "tags": ["psychology", "loneliness", "friendship", "mental health", "ai", "shorts", "mythorfact"],
+  "sources": [
+    {"name": "UBC News 2026", "url": "https://news.ubc.ca/2026/04/texting-with-a-stranger-beats-a-chatbot-at-easing-loneliness/"},
+    {"name": "UBC Psychology", "url": "https://psych.ubc.ca/news/texting-with-a-stranger-beats-a-chatbot-at-easing-loneliness/"}
+  ],
+  "theme": ["#EDE7FF", "#DCD3FF"],
+  "beats": [
+    {"type": "hook", "text": "Lonely? Just talk to an AI? 🤖", "seconds": 2},
+    {"type": "question", "label": "MYTH or FACT?", "question": "Chatting with an AI eases loneliness as well as texting a real person", "answers": ["MYTH", "FACT"], "correct": 0, "seconds": 4.5},
+    {"type": "countdown"},
+    {"type": "reveal", "seconds": 2.5},
+    {"type": "say", "icon": "📱", "text": "296 students, 2 weeks: only texting a REAL person cut loneliness", "mood": "shocked", "seconds": 4.5},
+    {"type": "say", "icon": "🤖", "text": "The chatbot lifted mood a bit, but NOT loneliness", "mood": "neutral", "seconds": 4},
+    {"type": "say", "icon": "💜", "text": "Why? With a person, you get to care for them TOO", "mood": "love", "seconds": 3.5},
+    {"type": "timer", "text": "Try it NOW: text someone \"thinking of you 💜\"", "seconds": 5},
+    {"type": "outro", "text": "Follow for a new brain trick EVERY day 💜", "seconds": 3}
+  ]
+}
