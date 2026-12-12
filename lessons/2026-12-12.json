@@ -1,0 +1,21 @@
+{
+  "id": "2026-12-12",
+  "format": "which",
+  "title": "Night owl or early bird? 🦉 What science says about YOUR sleep #shorts #psychology",
+  "description": "Comment your letter! 👇\n\nA 2026 McGill-led study in Nature Communications found five biological subtypes within night owls and early birds (three owl types, two early-bird types), not just two. And a Stanford study of about 74,000 UK adults (Psychiatry Research, 2024) found that night owls who stayed up late had worse mental health than night owls on earlier schedules. The researchers' advice: aim for lights out before 1 a.m. These are associations, not proof of cause.\n\nSources:\n• McGill University (2026): https://www.mcgill.ca/newsroom/node/330041\n• Stanford Medicine (2024): https://news.stanford.edu/stories/2024/05/night-owl-behavior-could-hurt-mental-health-sleep-study-finds\n\nGeneral education, not medical advice.\n#psychology #sleep #nightowl #mentalhealth #selfimprovement",
+  "tags": ["psychology", "sleep", "night owl", "mental health", "self improvement", "shorts", "chronotype"],
+  "sources": [
+    {"name": "McGill University 2026", "url": "https://www.mcgill.ca/newsroom/node/330041"},
+    {"name": "Stanford Medicine 2024", "url": "https://news.stanford.edu/stories/2024/05/night-owl-behavior-could-hurt-mental-health-sleep-study-finds"}
+  ],
+  "theme": ["#CFC8F5", "#B3A8EC"],
+  "beats": [
+    {"type": "hook", "text": "Night owl or early bird? 🦉", "seconds": 2},
+    {"type": "question", "label": "WHICH ONE ARE YOU?", "question": "If you could choose, when would you sleep?", "answers": ["Early bird: bed by 10pm", "Night owl: up past midnight", "Somewhere in between"], "seconds": 5},
+    {"type": "countdown"},
+    {"type": "say", "icon": "🧬", "text": "A 2026 study found 5 TYPES of owls and early birds, not just 2", "mood": "shocked", "seconds": 4.5},
+    {"type": "say", "icon": "🌙", "text": "But in 74,000 adults, staying up LATE was linked to worse mental health", "mood": "neutral", "seconds": 5},
+    {"type": "say", "icon": "😴", "text": "Even for night owls! The researchers' tip: lights out before 1AM", "mood": "happy", "seconds": 4.5},
+    {"type": "outro", "text": "Comment your letter 👇 and follow for more 💜", "seconds": 3}
+  ]
+}
