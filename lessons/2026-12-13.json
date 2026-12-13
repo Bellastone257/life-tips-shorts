@@ -1,0 +1,20 @@
+{
+  "id": "2026-12-13",
+  "format": "try",
+  "title": "The gratitude trick that works BEST 💌 Try it now #shorts #psychology",
+  "description": "Do it with Lia right now! 💌\n\nA multinational megastudy in PNAS tested six short gratitude practices on 10,696 people in 34 countries. Gratitude practices most reliably boosted positive feelings. The strongest practice was writing and sending a message to someone you're grateful to; listing things you're grateful for had the smallest effect. Results varied a lot between countries.\n\nSources:\n• \"A multinational megastudy of the effects of gratitude practices on subjective well-being\", PNAS: https://research.sabanciuniv.edu/id/eprint/54109/\n• FAPESP: https://agencia.fapesp.br/mega-study-analyzes-the-impact-of-gratitude-interventions/58876\n\n#psychology #gratitude #happiness #wellbeing #selfimprovement",
+  "tags": ["psychology", "gratitude", "happiness", "wellbeing", "self improvement", "shorts", "life tips"],
+  "sources": [
+    {"name": "Gratitude megastudy, PNAS", "url": "https://research.sabanciuniv.edu/id/eprint/54109/"},
+    {"name": "FAPESP", "url": "https://agencia.fapesp.br/mega-study-analyzes-the-impact-of-gratitude-interventions/58876"}
+  ],
+  "theme": ["#FFE6F0", "#FFD3E4"],
+  "beats": [
+    {"type": "hook", "text": "The gratitude trick that works BEST 💌", "seconds": 2},
+    {"type": "say", "icon": "🌍", "text": "A study in 34 countries tested 6 gratitude exercises on 10,696 people", "mood": "shocked", "seconds": 4.5},
+    {"type": "say", "icon": "📈", "text": "Gratitude boosted good feelings… but ONE exercise worked best", "mood": "happy", "seconds": 4},
+    {"type": "say", "icon": "💌", "text": "Writing AND SENDING a thank-you message to someone", "mood": "love", "seconds": 4},
+    {"type": "timer", "text": "Try it NOW: text someone \"thank you for…\" and hit SEND", "seconds": 10},
+    {"type": "outro", "text": "Who did you thank? 👇 Follow for more 💜", "seconds": 3}
+  ]
+}
