@@ -1,0 +1,23 @@
+{
+  "id": "2026-12-14",
+  "format": "quiz",
+  "title": "Are you studying the WRONG way? 📚 Quick memory quiz #shorts #psychology",
+  "description": "Pause and guess before the answer! 👀\n\nTesting yourself (\"retrieval practice\"), especially spread out over time, is one of the best-supported ways to remember things, confirmed in labs, classrooms and workplaces. And a 2026 study from the National University of Singapore (Cognitive Research: Principles and Implications, 341 adults learning Spanish) found that guessing before seeing the answer, then getting feedback, improved later recall compared with just studying.\n\nSources:\n• Carpenter, Pan & Butler, Nature Reviews Psychology (2022), via World Economic Forum: https://www.weforum.org/stories/2022/11/spacing-retrieval-practice-memory-tricks-benefits/\n• NUS (2026): https://fass.nus.edu.sg/news/2026/04/16/study-confirms-guessing-before-learning-improves-memory-in-language-learning/\n\n#psychology #studytips #memory #learning #students",
+  "tags": ["psychology", "study tips", "memory", "learning", "students", "shorts", "productivity"],
+  "sources": [
+    {"name": "Carpenter et al., Nature Reviews Psychology 2022", "url": "https://www.weforum.org/stories/2022/11/spacing-retrieval-practice-memory-tricks-benefits/"},
+    {"name": "NUS 2026", "url": "https://fass.nus.edu.sg/news/2026/04/16/study-confirms-guessing-before-learning-improves-memory-in-language-learning/"}
+  ],
+  "theme": ["#E0F7F4", "#C9EFE9"],
+  "beats": [
+    {"type": "hook", "text": "Studying the WRONG way? 📚", "seconds": 2},
+    {"type": "question", "label": "QUICK QUIZ", "question": "What helps you REMEMBER the most?", "answers": ["Re-reading your notes", "Highlighting", "Testing yourself"], "correct": 2, "seconds": 4.5},
+    {"type": "countdown"},
+    {"type": "reveal", "seconds": 2.5},
+    {"type": "say", "icon": "🧠", "text": "Testing yourself is one of the most PROVEN study tricks", "mood": "happy", "seconds": 4},
+    {"type": "say", "icon": "😮", "text": "A 2026 study: even GUESSING before learning boosted memory", "mood": "shocked", "seconds": 4.5},
+    {"type": "say", "icon": "😉", "text": "…which is what you just did in this QUIZ!", "mood": "love", "seconds": 3},
+    {"type": "timer", "text": "Try it: close your notes and write 3 things you REMEMBER", "seconds": 5},
+    {"type": "outro", "text": "Follow for a new brain trick EVERY day 💜", "seconds": 3}
+  ]
+}
