@@ -1,0 +1,23 @@
+{
+  "id": "2026-12-15",
+  "format": "myth",
+  "title": "Does being OVERconfident help you learn? 😎 Myth or fact #shorts #psychology",
+  "description": "Pause and guess before the answer! 👀\n\nA 2007 study suggested that overconfident children learn better. In 2026, researchers reanalyzed it in Psychological Science (Hu et al.) and found the \"benefit\" could be explained by how the children were grouped and by regression to the mean, a statistical illusion. Simulations showed the analysis itself could make overconfidence look helpful. Knowing what you REALLY know, for example by testing yourself, is the better bet.\n\nSources:\n• Association for Psychological Science (2026): https://www.psychologicalscience.org/news/2026-jul-inflated-confidence.html\n• EurekAlert: https://www.eurekalert.org/news-releases/1138957\n\n#psychology #confidence #learning #studytips #mythorfact",
+  "tags": ["psychology", "confidence", "learning", "study tips", "shorts", "mythorfact", "self improvement"],
+  "sources": [
+    {"name": "Hu et al., Psychological Science 2026 (APS news)", "url": "https://www.psychologicalscience.org/news/2026-jul-inflated-confidence.html"},
+    {"name": "EurekAlert", "url": "https://www.eurekalert.org/news-releases/1138957"}
+  ],
+  "theme": ["#FFF0DD", "#FFE0BF"],
+  "beats": [
+    {"type": "hook", "text": "Fake it till you MAKE it? 😎", "seconds": 2},
+    {"type": "question", "label": "MYTH or FACT?", "question": "Being OVERconfident helps you learn better", "answers": ["MYTH", "FACT"], "correct": 0, "seconds": 4},
+    {"type": "countdown"},
+    {"type": "reveal", "seconds": 2.5},
+    {"type": "say", "icon": "📊", "text": "An old study said overconfident kids learn MORE", "mood": "neutral", "seconds": 3.5},
+    {"type": "say", "icon": "🔍", "text": "In 2026, scientists re-checked it: the effect was a STATISTICAL illusion", "mood": "shocked", "seconds": 5},
+    {"type": "say", "icon": "🧠", "text": "Better bet? Know what you REALLY know: test yourself", "mood": "happy", "seconds": 4},
+    {"type": "timer", "text": "Try it: ask yourself 3 questions about what you learned TODAY", "seconds": 5},
+    {"type": "outro", "text": "Follow for a new brain trick EVERY day 💜", "seconds": 3}
+  ]
+}
