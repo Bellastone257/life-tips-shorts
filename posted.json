@@ -157,5 +157,24 @@
         "post": "6b2037eab32ad8da67ffb78a"
       }
     ]
+  },
+  {
+    "id": "2026-12-15",
+    "date": "2026-12-15T18:40:24.082Z",
+    "video": "https://github.com/Bellastone257/life-tips-shorts/releases/download/videos/2026-12-15.mp4",
+    "buffer": [
+      {
+        "service": "instagram",
+        "channel": "bellstone001",
+        "ok": true,
+        "post": "6b21898a354c4ab91728a8d5"
+      },
+      {
+        "service": "youtube",
+        "channel": "Lia Explains",
+        "ok": true,
+        "post": "6b2189948d03dfd0b220a12a"
+      }
+    ]
   }
 ]
