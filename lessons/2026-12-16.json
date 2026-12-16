@@ -1,0 +1,22 @@
+{
+  "id": "2026-12-16",
+  "format": "which",
+  "title": "When stress hits, which one are you? 🤯 #shorts #psychology",
+  "description": "Comment your letter 👇\n\nA 2026 USC-led study in PLOS ONE followed 4,030 U.S. adults through the COVID-19 pandemic. People higher in neuroticism (a tendency to worry and feel stressed easily) had larger and longer-lasting rises in anxiety and depression symptoms. Conscientiousness (being organized and planning ahead) looked modestly protective, especially in adults 60+. It's an observational study: it shows links, not cause, and a trait is a risk factor, not a diagnosis.\n\nTry this: next time you start spiraling, write down ONE small next step you can take.\n\nNot medical advice. If you're struggling, please talk to someone you trust or a professional.\n\nSources:\n• USC Today (2026): https://today.usc.edu/personality-traits-influence-level-of-lasting-distress-during-a-crisis-usc-led-study-finds/\n• CIDRAP: https://www.cidrap.umn.edu/covid-19/personality-traits-may-help-explain-persistent-mental-distress-during-covid-pandemic\n\n#psychology #stress #personality #anxiety #mentalhealth",
+  "tags": ["psychology", "stress", "personality", "anxiety", "shorts", "which one are you", "mental health"],
+  "sources": [
+    {"name": "USC Today: personality traits and lasting distress (PLOS ONE 2026)", "url": "https://today.usc.edu/personality-traits-influence-level-of-lasting-distress-during-a-crisis-usc-led-study-finds/"},
+    {"name": "CIDRAP", "url": "https://www.cidrap.umn.edu/covid-19/personality-traits-may-help-explain-persistent-mental-distress-during-covid-pandemic"}
+  ],
+  "theme": ["#D6F0E8", "#BDE5D8"],
+  "beats": [
+    {"type": "hook", "text": "Your STRESS style says a lot 🤯", "seconds": 2},
+    {"type": "question", "label": "WHICH ONE ARE YOU?", "question": "Something stressful happens. What do you do?", "answers": ["Overthink it all night", "Make a plan right away", "Ignore it and scroll"], "seconds": 5},
+    {"type": "countdown"},
+    {"type": "say", "icon": "🧪", "text": "A 2026 study followed 4,030 adults through the pandemic", "mood": "neutral", "seconds": 4},
+    {"type": "say", "icon": "🌀", "text": "Big WORRIERS had stress that lasted LONGER", "mood": "shocked", "seconds": 4},
+    {"type": "say", "icon": "📋", "text": "PLANNERS looked a bit more protected", "mood": "happy", "seconds": 3.5},
+    {"type": "timer", "text": "Spiraling? Write down ONE small next step", "seconds": 4},
+    {"type": "outro", "text": "Comment your letter 👇 and follow for more 💜", "seconds": 3}
+  ]
+}
