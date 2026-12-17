@@ -1,0 +1,19 @@
+{
+  "id": "2026-12-17",
+  "format": "try",
+  "title": "A mindful minute today = calmer mind in 2 days? 🧘 #shorts #psychology",
+  "description": "Try it with Lia 👇\n\nIn an 8-week mindfulness trial published in the journal Mindfulness in 2026 (Verhaeghen, Aikman & Ram), people did short daily meditation and mindful routines and checked in regularly. On days they were more mindful, they had less rumination and fewer distracting, intrusive thoughts the next day, and those changes were linked to better mental health about two days later, with effects rippling for up to four days. This shows a day-by-day link inside a trial, not proof that one session alone changes everything.\n\nNot medical advice.\n\nSource:\n• PsyPost (2026): https://www.psypost.org/how-a-single-mindful-moment-improves-mental-health-for-days/\n\n#psychology #mindfulness #mentalhealth #overthinking #selfimprovement",
+  "tags": ["psychology", "mindfulness", "mental health", "overthinking", "shorts", "try this", "self improvement"],
+  "sources": [
+    {"name": "PsyPost: how a single mindful moment improves mental health for days (Mindfulness, 2026)", "url": "https://www.psypost.org/how-a-single-mindful-moment-improves-mental-health-for-days/"}
+  ],
+  "theme": ["#E3F1FF", "#CCE4FB"],
+  "beats": [
+    {"type": "hook", "text": "Too many THOUGHTS in your head? 🌀", "seconds": 2},
+    {"type": "say", "icon": "🧪", "text": "A 2026 study tracked people during an 8-week mindfulness program", "mood": "neutral", "seconds": 4.5},
+    {"type": "say", "icon": "🧘", "text": "On MINDFUL days, they had fewer distracting thoughts the next day", "mood": "shocked", "seconds": 4.5},
+    {"type": "say", "icon": "📈", "text": "And better mental health about 2 DAYS later", "mood": "happy", "seconds": 3.5},
+    {"type": "timer", "text": "Try it NOW: listen to every sound around you. Just notice, don't judge", "seconds": 10},
+    {"type": "outro", "text": "How many sounds did you hear? 👇 Follow for more 💜", "seconds": 3}
+  ]
+}
