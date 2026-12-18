@@ -1,0 +1,22 @@
+{
+  "id": "2026-12-18",
+  "format": "quiz",
+  "title": "Did they REALLY like talking to you? 🤔 The liking gap #shorts #psychology",
+  "description": "Pause and guess before the answer! 👀\n\nThe \"liking gap\": in studies by Boothby, Cooney, Sandstrom & Clark (Psychological Science, 2018), after conversations with strangers, people consistently UNDERESTIMATED how much their partner liked them and enjoyed their company.\n\nAnd small chats matter: in Gillian Sandstrom's research (revisited by NPR in 2026), people were happier on days when they had more brief interactions with \"weak ties\": acquaintances and strangers. These studies are correlational, so they show a link, not proof of cause.\n\nTry it: say hi to one person you don't usually talk to today.\n\nSources:\n• NPR (2026): https://www.npr.org/2026/05/09/g-s1-119761/hello-greeting-strangers-benefit-social-ties\n• The Liking Gap (Psychological Science, 2018): https://journals.sagepub.com/doi/10.1177/0956797618783714\n\n#psychology #socialskills #confidence #shyness #friendship",
+  "tags": ["psychology", "liking gap", "social skills", "shyness", "confidence", "shorts", "quiz"],
+  "sources": [
+    {"name": "NPR: why saying hello to strangers can be good for you (2026)", "url": "https://www.npr.org/2026/05/09/g-s1-119761/hello-greeting-strangers-benefit-social-ties"},
+    {"name": "Boothby et al., The Liking Gap, Psychological Science 2018", "url": "https://journals.sagepub.com/doi/10.1177/0956797618783714"}
+  ],
+  "theme": ["#FFF4D6", "#FFE8B0"],
+  "beats": [
+    {"type": "hook", "text": "Did they REALLY like you? 🤔", "seconds": 2},
+    {"type": "question", "label": "QUICK QUIZ", "question": "After chatting with a stranger, most people think the other person liked them…", "answers": ["MORE than they did", "About right", "LESS than they did"], "correct": 2, "seconds": 5},
+    {"type": "countdown"},
+    {"type": "reveal", "seconds": 2.5},
+    {"type": "say", "icon": "💛", "text": "It's called the LIKING GAP: people like you more than you think", "mood": "love", "seconds": 4.5},
+    {"type": "say", "icon": "☕", "text": "And people were HAPPIER on days with more small chats", "mood": "happy", "seconds": 4},
+    {"type": "timer", "text": "Today: say hi to ONE person you don't usually talk to", "seconds": 4},
+    {"type": "outro", "text": "Follow for a new brain trick EVERY day 💜", "seconds": 3}
+  ]
+}
