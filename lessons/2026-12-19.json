@@ -1,0 +1,23 @@
+{
+  "id": "2026-12-19",
+  "format": "myth",
+  "title": "Multitasking makes you faster? 🤹 Myth or fact #shorts #psychology",
+  "description": "Pause and guess before the answer! 👀\n\nYour brain doesn't really do two things at once: it SWITCHES, and every switch has a cost.\n\n• University of Chicago (Nature Neuroscience, 2026): limits on juggling tasks come from \"interference\" between how the brain represents different inputs, worst when it's unclear what's relevant.\n• University of Calgary (Nature Human Behaviour, 2026): in records of 300,000 transplant surgeries by 982 surgeons, unmanaged switching between surgery types closed the gap between experienced and novice surgeons by more than half. The authors estimate up to 9% of yearly work time goes to task switching.\n\nTry this: group similar tasks together (all messages, then all homework) instead of jumping back and forth.\n\nSources:\n• UChicago News (2026): https://news.uchicago.edu/story/what-goes-your-brain-when-youre-trying-multitask\n• UCalgary News (2026): https://ucalgary.ca/news/what-switch-tax-costing-you\n\n#psychology #productivity #focus #multitasking #studytips",
+  "tags": ["psychology", "multitasking", "focus", "productivity", "shorts", "mythorfact", "brain"],
+  "sources": [
+    {"name": "UChicago: what goes on in your brain when you're trying to multitask (Nature Neuroscience 2026)", "url": "https://news.uchicago.edu/story/what-goes-your-brain-when-youre-trying-multitask"},
+    {"name": "UCalgary: what is the switch tax costing you? (Nature Human Behaviour 2026)", "url": "https://ucalgary.ca/news/what-switch-tax-costing-you"}
+  ],
+  "theme": ["#EDE7FF", "#DCD2FF"],
+  "beats": [
+    {"type": "hook", "text": "Doing 3 things at ONCE? 🤹", "seconds": 2},
+    {"type": "question", "label": "MYTH or FACT?", "question": "Multitasking helps you get MORE done", "answers": ["MYTH", "FACT"], "correct": 0, "seconds": 4},
+    {"type": "countdown"},
+    {"type": "reveal", "seconds": 2.5},
+    {"type": "say", "icon": "🔀", "text": "Your brain doesn't multitask: it SWITCHES, and every switch costs you", "mood": "shocked", "seconds": 4.5},
+    {"type": "say", "icon": "🩺", "text": "A 2026 study of 982 surgeons: switching ate up to 9% of work time", "mood": "neutral", "seconds": 5},
+    {"type": "say", "icon": "📦", "text": "The fix? BATCH similar tasks together", "mood": "happy", "seconds": 3.5},
+    {"type": "timer", "text": "Try it: put your phone away for the next 25 minutes", "seconds": 4},
+    {"type": "outro", "text": "Follow for a new brain trick EVERY day 💜", "seconds": 3}
+  ]
+}
