@@ -1,0 +1,22 @@
+{
+  "id": "2026-12-20",
+  "format": "which",
+  "title": "What's your love language? 💕 Science has a twist #shorts #psychology",
+  "description": "Comment your letter 👇\n\nThe \"5 love languages\" are super popular, but recent research tells a different story:\n• A review in Current Directions in Psychological Science (Impett, Park & Muise) found little evidence that couples who MATCH love languages are happier, and showing love in ALL the ways was linked to more relationship satisfaction.\n• A preregistered study of 499 people in long-term relationships found less than half even had a clear primary love language.\n\nThe researchers' idea: love is more like a MENU than one language.\n\nSources:\n• Current Directions in Psychological Science: https://journals.sagepub.com/doi/10.1177/09637214231217663\n• Revisiting the Five Love Languages (PubMed): https://pubmed.ncbi.nlm.nih.gov/40977357/\n• Greater Good Magazine: https://greatergood.berkeley.edu/article/item/love_is_a_menu_not_five_languages\n\n#psychology #lovelanguages #relationships #love #couples",
+  "tags": ["psychology", "love languages", "relationships", "love", "couples", "shorts", "which one are you"],
+  "sources": [
+    {"name": "Impett, Park & Muise, Current Directions in Psychological Science", "url": "https://journals.sagepub.com/doi/10.1177/09637214231217663"},
+    {"name": "Revisiting the Five Love Languages Framework (PubMed)", "url": "https://pubmed.ncbi.nlm.nih.gov/40977357/"},
+    {"name": "Greater Good: love is a menu, not five languages", "url": "https://greatergood.berkeley.edu/article/item/love_is_a_menu_not_five_languages"}
+  ],
+  "theme": ["#FFE4EC", "#FFD0DE"],
+  "beats": [
+    {"type": "hook", "text": "What's your LOVE language? 💕", "seconds": 2},
+    {"type": "question", "label": "WHICH ONE ARE YOU?", "question": "What makes you feel the most loved?", "answers": ["Sweet words & compliments", "Time together, no phones", "Hugs & cuddles"], "seconds": 5},
+    {"type": "countdown"},
+    {"type": "say", "icon": "😮", "text": "Plot twist: in one study, less than HALF had one clear love language", "mood": "shocked", "seconds": 5},
+    {"type": "say", "icon": "🔬", "text": "And couples who MATCH weren't clearly happier", "mood": "neutral", "seconds": 4},
+    {"type": "say", "icon": "🍽️", "text": "Love is a MENU: showing it in ALL the ways was linked to happier couples", "mood": "love", "seconds": 5},
+    {"type": "outro", "text": "Comment your letter 👇 and follow for more 💜", "seconds": 3}
+  ]
+}
