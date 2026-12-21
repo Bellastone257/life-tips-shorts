@@ -1,0 +1,20 @@
+{
+  "id": "2026-12-21",
+  "format": "try",
+  "title": "Can't fall asleep? Try this 5-minute trick tonight 📝 #shorts #psychology",
+  "description": "Try it tonight 👇\n\nIn a sleep-lab study at Baylor University (Scullin et al., Journal of Experimental Psychology: General, 2018), 57 healthy young adults spent 5 minutes writing before bed while their sleep was measured objectively. People who wrote a TO-DO list for the coming days fell asleep faster than people who wrote about tasks they had already finished, and the more specific the list, the faster they fell asleep. It's one small study, so think of it as an easy thing to try, not a cure.\n\nNot medical advice. If sleep problems last, talk to a doctor.\n\nSources:\n• Baylor University: https://kellercenter.hankamer.baylor.edu/news/story/2018/effects-bedtime-writing\n• The study (PubMed): https://pubmed.ncbi.nlm.nih.gov/29058942/\n\n#psychology #sleep #insomnia #anxiety #sleeptips",
+  "tags": ["psychology", "sleep", "insomnia", "to-do list", "sleep tips", "shorts", "try this"],
+  "sources": [
+    {"name": "Baylor University: the effects of bedtime writing", "url": "https://kellercenter.hankamer.baylor.edu/news/story/2018/effects-bedtime-writing"},
+    {"name": "Scullin et al., J Exp Psychol Gen 2018 (PubMed)", "url": "https://pubmed.ncbi.nlm.nih.gov/29058942/"}
+  ],
+  "theme": ["#E6E4FA", "#D2CEF5"],
+  "beats": [
+    {"type": "hook", "text": "Brain won't SHUT OFF at night? 🌙", "seconds": 2},
+    {"type": "say", "icon": "🛌", "text": "In a sleep lab, people wrote for 5 minutes before bed", "mood": "neutral", "seconds": 4},
+    {"type": "say", "icon": "📝", "text": "Those who wrote a TO-DO list for tomorrow fell asleep FASTER", "mood": "shocked", "seconds": 4.5},
+    {"type": "say", "icon": "🎯", "text": "And the more SPECIFIC the list, the faster they slept", "mood": "happy", "seconds": 4},
+    {"type": "timer", "text": "Try it TONIGHT: write every task for tomorrow, even tiny ones", "seconds": 8},
+    {"type": "outro", "text": "Tell me tomorrow if it worked 👇 Follow for more 💜", "seconds": 3}
+  ]
+}
