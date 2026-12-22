@@ -1,0 +1,22 @@
+{
+  "id": "2026-12-22",
+  "format": "quiz",
+  "title": "The gift people secretly LOVE most 🎁 (not what you think) #shorts #psychology",
+  "description": "Pause and guess before the answer! 👀\n\nGift research has some surprises for Christmas:\n• Recipients appreciate gifts they ASKED for more than givers expect. Givers often think a surprise feels more thoughtful, but recipients tend to prefer what they requested.\n• Recipients don't appreciate pricier gifts more than modest ones.\n• Givers underestimate how much people value useful, practical gifts, and experience gifts can make people feel closer to the giver.\n\nTry this: just ask what they'd like, or buy something from their wish list. It's not lazy, it's science.\n\nSources:\n• Greater Good Magazine: https://greatergood.berkeley.edu/article/item/how_psychology_can_help_you_choose_a_great_gift\n• Knowledge at Wharton: https://knowledge.wharton.upenn.edu/article/the-science-of-gifting-how-to-pick-a-better-present/\n\n#psychology #christmas #gifts #giftideas #relationships",
+  "tags": ["psychology", "christmas", "gifts", "gift ideas", "relationships", "shorts", "quiz"],
+  "sources": [
+    {"name": "Greater Good: how psychology can help you choose a great gift", "url": "https://greatergood.berkeley.edu/article/item/how_psychology_can_help_you_choose_a_great_gift"},
+    {"name": "Knowledge at Wharton: the science of gifting", "url": "https://knowledge.wharton.upenn.edu/article/the-science-of-gifting-how-to-pick-a-better-present/"}
+  ],
+  "theme": ["#FFE3E3", "#FFCFCF"],
+  "beats": [
+    {"type": "hook", "text": "Still need a GIFT? 🎁 Watch this", "seconds": 2},
+    {"type": "question", "label": "QUICK QUIZ", "question": "Which gift do people appreciate MORE than givers expect?", "answers": ["A pricey gift", "A big surprise", "Something they ASKED for"], "correct": 2, "seconds": 5},
+    {"type": "countdown"},
+    {"type": "reveal", "seconds": 2.5},
+    {"type": "say", "icon": "📝", "text": "Givers think surprises feel more thoughtful… but people prefer what they ASKED for", "mood": "shocked", "seconds": 5},
+    {"type": "say", "icon": "💸", "text": "And pricier gifts were NOT appreciated more", "mood": "neutral", "seconds": 3.5},
+    {"type": "timer", "text": "Try it: just ask \"what would you love this year?\"", "seconds": 4},
+    {"type": "outro", "text": "Follow for a new brain trick EVERY day 💜", "seconds": 3}
+  ]
+}
