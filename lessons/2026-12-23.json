@@ -1,0 +1,22 @@
+{
+  "id": "2026-12-23",
+  "format": "myth",
+  "title": "Does sugar make kids HYPER? 🍭 Myth or fact #shorts #psychology",
+  "description": "Pause and guess before the answer! 👀\n\nPerfect for the holidays: a meta-analysis in JAMA (Wolraich et al., 1995) combined 23 experiments from 16 papers and found that sugar does not affect children's behavior or thinking. The authors said a small effect, or effects in some children, can't be fully ruled out, and experts say the question is still open for some kids with ADHD.\n\nThe twist is EXPECTATION: in one study, mothers who were told their child had eaten sugar rated them as more hyperactive, even though the kids hadn't had any.\n\nSources:\n• JAMA meta-analysis (PubMed): https://pubmed.ncbi.nlm.nih.gov/7474248/\n• The Conversation: https://theconversation.com/no-sugar-doesnt-make-your-kids-hyperactive-229107\n\n#psychology #parenting #christmas #sugar #mythorfact",
+  "tags": ["psychology", "sugar", "parenting", "christmas", "myths", "shorts", "mythorfact"],
+  "sources": [
+    {"name": "Wolraich et al., JAMA 1995 meta-analysis (PubMed)", "url": "https://pubmed.ncbi.nlm.nih.gov/7474248/"},
+    {"name": "The Conversation: no, sugar doesn't make your kids hyperactive", "url": "https://theconversation.com/no-sugar-doesnt-make-your-kids-hyperactive-229107"}
+  ],
+  "theme": ["#E4F6E9", "#CDEFD6"],
+  "beats": [
+    {"type": "hook", "text": "Too much candy = CHAOS? 🍭", "seconds": 2},
+    {"type": "question", "label": "MYTH or FACT?", "question": "Sugar makes kids HYPERACTIVE", "answers": ["MYTH", "FACT"], "correct": 0, "seconds": 4},
+    {"type": "countdown"},
+    {"type": "reveal", "seconds": 2.5},
+    {"type": "say", "icon": "🔬", "text": "23 experiments combined: sugar did NOT change kids' behavior", "mood": "shocked", "seconds": 4.5},
+    {"type": "say", "icon": "👀", "text": "Twist: parents TOLD their kid had sugar saw them as more hyper… with zero sugar!", "mood": "neutral", "seconds": 5},
+    {"type": "say", "icon": "🧠", "text": "Your EXPECTATIONS change what you see", "mood": "happy", "seconds": 3.5},
+    {"type": "outro", "text": "Follow for a new brain trick EVERY day 💜", "seconds": 3}
+  ]
+}
