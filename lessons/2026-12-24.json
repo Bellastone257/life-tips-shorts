@@ -1,0 +1,81 @@
+{
+  "id": "2026-12-24",
+  "format": "which",
+  "title": "Christmas songs make you feel… ? 🎄 What it says about you #shorts #psychology",
+  "description": "Comment your letter 👇 Merry Christmas from Lia! 🎄\n\nThat warm, bittersweet feeling is NOSTALGIA, and psychologists Constantine Sedikides and Tim Wildschut (University of Southampton) have studied it for years. Their research describes nostalgia as a bittersweet but mostly positive and deeply social emotion. In their experiments, bringing back nostalgic memories increased people's sense of meaning in life, mainly by making them feel more connected to others. Most of this work comes from the same research group.\n\nTry this tonight: share one favorite holiday memory with someone.\n\nSources:\n• Sedikides & Wildschut, Review of General Psychology (2018): https://eprints.soton.ac.uk/407780/\n• The Psychologist (BPS): https://bps.org.uk/psychologist/nostalgia-cowbells-meaning-life\n\n#psychology #christmas #nostalgia #holidays #feelings",
+  "tags": [
+    "psychology",
+    "christmas",
+    "nostalgia",
+    "holidays",
+    "christmas songs",
+    "shorts",
+    "which one are you"
+  ],
+  "sources": [
+    {
+      "name": "Sedikides & Wildschut, Nostalgia as a wellspring of meaning, Review of General Psychology 2018",
+      "url": "https://eprints.soton.ac.uk/407780/"
+    },
+    {
+      "name": "The Psychologist (BPS): nostalgia, from cowbells to the meaning of life",
+      "url": "https://bps.org.uk/psychologist/nostalgia-cowbells-meaning-life"
+    }
+  ],
+  "theme": [
+    "#FFE9E0",
+    "#FFD6C7"
+  ],
+  "beats": [
+    {
+      "type": "hook",
+      "text": "Christmas songs make you feel…? 🎄",
+      "seconds": 2
+    },
+    {
+      "type": "question",
+      "label": "WHICH ONE ARE YOU?",
+      "question": "When a Christmas song comes on, you feel…",
+      "answers": [
+        "Happy & excited",
+        "Warm but a little sad",
+        "Annoyed, not again!"
+      ],
+      "seconds": 5
+    },
+    {
+      "type": "countdown"
+    },
+    {
+      "type": "say",
+      "icon": "🥹",
+      "text": "B? That bittersweet feeling is NOSTALGIA",
+      "mood": "love",
+      "seconds": 3.5
+    },
+    {
+      "type": "say",
+      "icon": "🔬",
+      "text": "In experiments, nostalgic memories gave people more MEANING in life",
+      "mood": "shocked",
+      "seconds": 4.5
+    },
+    {
+      "type": "say",
+      "icon": "🤝",
+      "text": "Mostly because they felt more CONNECTED to others",
+      "mood": "happy",
+      "seconds": 4
+    },
+    {
+      "type": "timer",
+      "text": "Tonight: share ONE favorite holiday memory with someone",
+      "seconds": 4
+    },
+    {
+      "type": "outro",
+      "text": "Comment your letter 👇 Merry Christmas 💜",
+      "seconds": 3
+    }
+  ]
+}
