@@ -1,0 +1,20 @@
+{
+  "id": "2026-12-25",
+  "format": "try",
+  "title": "Make today's best moment LAST longer 📸 Try this #shorts #psychology",
+  "description": "Merry Christmas from Lia! 🎄 Try it with me 👇\n\nIt's called SAVORING. One savoring trick is the \"mental photograph\": fully notice a good moment while planning to remember it later.\n\nIn an experiment by Klibert and colleagues (Frontiers in Psychology, 2022), university students first went through a stressful social task. Those randomly assigned to a short \"savoring the moment\" exercise afterwards reported more positive emotions than students in the control group.\n\nSources:\n• Klibert et al., Frontiers in Psychology 2022: https://www.frontiersin.org/articles/10.3389/fpsyg.2022.791040\n• NPR (2025), the science of savoring: https://www.npr.org/2025/03/10/nx-s1-5321929/savoring-stress-family-science-happiness\n\n#psychology #christmas #happiness #savoring #mindfulness",
+  "tags": ["psychology", "christmas", "happiness", "savoring", "positive emotions", "shorts", "try this"],
+  "sources": [
+    {"name": "Klibert et al., Savoring Interventions Increase Positive Emotions, Frontiers in Psychology 2022", "url": "https://www.frontiersin.org/articles/10.3389/fpsyg.2022.791040"},
+    {"name": "NPR: how the science of savoring can help you (2025)", "url": "https://www.npr.org/2025/03/10/nx-s1-5321929/savoring-stress-family-science-happiness"}
+  ],
+  "theme": ["#FFF1D9", "#FFE2B3"],
+  "beats": [
+    {"type": "hook", "text": "Good moments go by TOO fast? 🎄", "seconds": 2},
+    {"type": "say", "icon": "📸", "text": "Psychologists call this trick SAVORING: a mental photograph", "mood": "happy", "seconds": 4},
+    {"type": "say", "icon": "🧪", "text": "In an experiment, a short savoring exercise brought MORE positive emotions", "mood": "shocked", "seconds": 4.5},
+    {"type": "say", "icon": "✨", "text": "Even right after a STRESSFUL task", "mood": "love", "seconds": 3},
+    {"type": "timer", "text": "Try it NOW: look around, notice one good thing, and say \"I'll remember this\"", "seconds": 10},
+    {"type": "outro", "text": "What's your mental photo today? 👇 Follow for more 💜", "seconds": 3}
+  ]
+}
