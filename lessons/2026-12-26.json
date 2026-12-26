@@ -1,0 +1,22 @@
+{
+  "id": "2026-12-26",
+  "format": "quiz",
+  "title": "The New Year's resolution trick most people get WRONG 🎆 #shorts #psychology",
+  "description": "Pause and guess before the answer! 👀\n\nIn a study of 1,066 people from the general public (Oscarsson, Carlbring, Andersson & Rozental, PLOS ONE 2020), people whose resolutions were about STARTING or doing something (approach goals) were more successful after one year than people whose resolutions were about quitting or avoiding something: 58.9% vs. 47.1%. It's one study, so take it as a useful pattern, not a rule.\n\nTry this: turn \"stop eating junk food\" into \"eat one fruit every day\".\n\nSources:\n• PLOS ONE (2020): https://pmc.ncbi.nlm.nih.gov/articles/PMC7725288\n• Stockholm University: https://www.su.se/english/news/articles/2022-02-07-how-to-succeed-in-keeping-your-new-years-resolution\n\n#psychology #newyear #newyearsresolution #goals #habits",
+  "tags": ["psychology", "new year", "new years resolution", "goals", "habits", "shorts", "quiz"],
+  "sources": [
+    {"name": "Oscarsson et al., PLOS ONE 2020", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7725288"},
+    {"name": "Stockholm University: how to succeed in keeping your New Year's resolution", "url": "https://www.su.se/english/news/articles/2022-02-07-how-to-succeed-in-keeping-your-new-years-resolution"}
+  ],
+  "theme": ["#E8E6FF", "#D5D1FF"],
+  "beats": [
+    {"type": "hook", "text": "Your 2027 resolution could FAIL 😬", "seconds": 2},
+    {"type": "question", "label": "QUICK QUIZ", "question": "Which resolution is MORE likely to last a year?", "answers": ["\"STOP eating junk food\"", "\"EAT a fruit every day\"", "Both the same"], "correct": 1, "seconds": 5},
+    {"type": "countdown"},
+    {"type": "reveal", "seconds": 2.5},
+    {"type": "say", "icon": "🎯", "text": "In a study of 1,066 people, goals to START something worked better", "mood": "happy", "seconds": 4.5},
+    {"type": "say", "icon": "📊", "text": "After 1 year: 59% success vs 47% for goals to QUIT something", "mood": "shocked", "seconds": 4.5},
+    {"type": "timer", "text": "Try it: turn your \"stop…\" goal into a \"start…\" goal", "seconds": 4},
+    {"type": "outro", "text": "Comment your 2027 goal 👇 Follow for more 💜", "seconds": 3}
+  ]
+}
