@@ -1,0 +1,22 @@
+{
+  "id": "2026-12-27",
+  "format": "myth",
+  "title": "It takes 21 days to build a habit? 📅 Myth or fact #shorts #psychology",
+  "description": "Pause and guess before the answer! 👀\n\nThe \"21 days\" idea comes from a 1960 self-help book, Psycho-Cybernetics, where a plastic surgeon noticed patients took about 21 days to get used to their new look. It was never a scientific rule.\n\nA 2024 systematic review in Healthcare (Singh et al., 20 studies, 2,601 adults) found habits took around 2 to 5 months on average, with a median of about 59 to 66 days, and anywhere from 4 to 335 days depending on the person and the habit. Simple habits, like drinking water, tend to form faster.\n\nSo if your new habit isn't automatic yet after 3 weeks, you're NOT failing. Keep going!\n\nSources:\n• ScienceDaily (2025): https://www.sciencedaily.com/releases/2025/01/250124151347.htm\n• Scientific American: https://www.scientificamerican.com/article/how-long-does-it-really-take-to-form-a-habit/\n\n#psychology #habits #newyear #motivation #selfimprovement",
+  "tags": ["psychology", "habits", "new year", "motivation", "self improvement", "shorts", "mythorfact"],
+  "sources": [
+    {"name": "ScienceDaily: habit formation review (Singh et al., Healthcare 2024)", "url": "https://www.sciencedaily.com/releases/2025/01/250124151347.htm"},
+    {"name": "Scientific American: how long does it really take to form a habit?", "url": "https://www.scientificamerican.com/article/how-long-does-it-really-take-to-form-a-habit/"}
+  ],
+  "theme": ["#E0F4FF", "#C8E9FC"],
+  "beats": [
+    {"type": "hook", "text": "New habit in 3 WEEKS? 📅", "seconds": 2},
+    {"type": "question", "label": "MYTH or FACT?", "question": "It takes 21 days to build a new habit", "answers": ["MYTH", "FACT"], "correct": 0, "seconds": 4},
+    {"type": "countdown"},
+    {"type": "reveal", "seconds": 2.5},
+    {"type": "say", "icon": "📖", "text": "\"21 days\" came from a 1960 self-help book, not a study", "mood": "shocked", "seconds": 4},
+    {"type": "say", "icon": "🔬", "text": "A 2024 review: habits took about 2 to 5 MONTHS on average", "mood": "neutral", "seconds": 4.5},
+    {"type": "say", "icon": "💪", "text": "Not automatic after 3 weeks? You're NOT failing. Keep going!", "mood": "happy", "seconds": 4},
+    {"type": "outro", "text": "Follow for a new brain trick EVERY day 💜", "seconds": 3}
+  ]
+}
