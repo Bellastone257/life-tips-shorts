@@ -1,0 +1,81 @@
+{
+  "id": "2026-12-28",
+  "format": "which",
+  "title": "When do you START your goals? 🗓️ Which one are you #shorts #psychology",
+  "description": "Comment your letter 👇\n\nIt's called the FRESH START EFFECT. In studies by Dai, Milkman & Riis (Management Science, 2014), Google searches for \"diet\", university gym visits and goal commitments all went UP after \"temporal landmarks\": a new week, month, year or semester, a birthday or a holiday. The researchers think landmarks help us feel separated from our past mistakes. The motivation boost can be short-lived, so use it to set up a plan.\n\nTry this: pick YOUR fresh start (Jan 1, next Monday… or today!) and write down the first tiny step.\n\nSources:\n• The paper (Management Science, 2014): https://faculty.wharton.upenn.edu/wp-content/uploads/2014/06/Dai_Fresh_Start_2014_Mgmt_Sci.pdf\n• Knowledge at Wharton: https://knowledge.wharton.upenn.edu/article/need-fresh-start-heres-begin/\n\n#psychology #newyear #goals #motivation #freshstart",
+  "tags": [
+    "psychology",
+    "fresh start effect",
+    "new year",
+    "goals",
+    "motivation",
+    "shorts",
+    "which one are you"
+  ],
+  "sources": [
+    {
+      "name": "Dai, Milkman & Riis, The Fresh Start Effect, Management Science 2014",
+      "url": "https://faculty.wharton.upenn.edu/wp-content/uploads/2014/06/Dai_Fresh_Start_2014_Mgmt_Sci.pdf"
+    },
+    {
+      "name": "Knowledge at Wharton: need a fresh start?",
+      "url": "https://knowledge.wharton.upenn.edu/article/need-fresh-start-heres-begin/"
+    }
+  ],
+  "theme": [
+    "#E6F7EE",
+    "#CFF0DE"
+  ],
+  "beats": [
+    {
+      "type": "hook",
+      "text": "When do YOU start your goals? 🗓️",
+      "seconds": 2
+    },
+    {
+      "type": "question",
+      "label": "WHICH ONE ARE YOU?",
+      "question": "You want to start a new habit. When do you begin?",
+      "answers": [
+        "January 1st",
+        "Next Monday",
+        "Right NOW"
+      ],
+      "seconds": 5
+    },
+    {
+      "type": "countdown"
+    },
+    {
+      "type": "say",
+      "icon": "📈",
+      "text": "Gym visits and goal sign-ups jump after a NEW week, month or year",
+      "mood": "shocked",
+      "seconds": 4.5
+    },
+    {
+      "type": "say",
+      "icon": "🎂",
+      "text": "Even after BIRTHDAYS! It's called the fresh start effect",
+      "mood": "happy",
+      "seconds": 4
+    },
+    {
+      "type": "say",
+      "icon": "🧠",
+      "text": "New dates make us feel separate from our OLD mistakes",
+      "mood": "love",
+      "seconds": 4
+    },
+    {
+      "type": "timer",
+      "text": "Pick YOUR fresh start and write the first tiny step",
+      "seconds": 4
+    },
+    {
+      "type": "outro",
+      "text": "Comment your letter 👇 and follow for more 💜",
+      "seconds": 3
+    }
+  ]
+}
