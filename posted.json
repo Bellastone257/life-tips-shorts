@@ -404,5 +404,24 @@
         "post": "6b315b2065381f754b50e252"
       }
     ]
+  },
+  {
+    "id": "2026-12-28",
+    "date": "2026-12-28T18:39:36.048Z",
+    "video": "https://github.com/Bellastone257/life-tips-shorts/releases/download/videos/2026-12-28.mp4",
+    "buffer": [
+      {
+        "service": "instagram",
+        "channel": "bellstone001",
+        "ok": true,
+        "post": "6b32acdbfc98c3714245dd96"
+      },
+      {
+        "service": "youtube",
+        "channel": "Lia Explains",
+        "ok": true,
+        "post": "6b32ace59efd29bb472e411d"
+      }
+    ]
   }
 ]
