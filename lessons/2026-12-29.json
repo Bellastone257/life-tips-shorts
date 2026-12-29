@@ -1,0 +1,20 @@
+{
+  "id": "2026-12-29",
+  "format": "try",
+  "title": "The \"IF-THEN\" trick that makes goals stick 🎯 Try it now #shorts #psychology",
+  "description": "Try it with Lia 👇\n\nIt's called an IMPLEMENTATION INTENTION: a plan in the form \"IF [situation], THEN I will [action]\".\n\nA meta-analysis by Gollwitzer & Sheeran (Advances in Experimental Social Psychology, 2006) combined 94 independent tests with over 8,000 participants and found that if-then plans had a medium-to-large positive effect on reaching goals, even compared with people who already had the goal. They seem to work best when you really want the goal.\n\nExample: \"IF I finish dinner, THEN I'll read 5 pages.\"\n\nSources:\n• National Cancer Institute, Implementation Intentions: https://cancercontrol.cancer.gov/brp/research/constructs/implementation-intentions\n• Gollwitzer & Oettingen, Planning promotes goal striving: https://www.socmot.uni-konstanz.de/sites/default/files/Gollwitzer_Oettingen_11_Planning_Goal_Striving.pdf\n\n#psychology #goals #newyear #habits #productivity",
+  "tags": ["psychology", "goals", "if-then plan", "new year", "habits", "shorts", "try this"],
+  "sources": [
+    {"name": "National Cancer Institute: Implementation Intentions", "url": "https://cancercontrol.cancer.gov/brp/research/constructs/implementation-intentions"},
+    {"name": "Gollwitzer & Oettingen: Planning promotes goal striving", "url": "https://www.socmot.uni-konstanz.de/sites/default/files/Gollwitzer_Oettingen_11_Planning_Goal_Striving.pdf"}
+  ],
+  "theme": ["#FFF0E0", "#FFE0C2"],
+  "beats": [
+    {"type": "hook", "text": "Goals keep FAILING? Try this 🎯", "seconds": 2},
+    {"type": "say", "icon": "🔀", "text": "Make an IF-THEN plan: \"IF this happens, THEN I'll do that\"", "mood": "happy", "seconds": 4.5},
+    {"type": "say", "icon": "📊", "text": "94 studies, 8,000+ people: if-then plans helped people reach goals MORE", "mood": "shocked", "seconds": 5},
+    {"type": "say", "icon": "📖", "text": "Example: \"IF I finish dinner, THEN I read 5 pages\"", "mood": "love", "seconds": 4},
+    {"type": "timer", "text": "Try it NOW: write ONE \"IF…, THEN I will…\" plan for 2027", "seconds": 10},
+    {"type": "outro", "text": "Share your if-then plan 👇 Follow for more 💜", "seconds": 3}
+  ]
+}
