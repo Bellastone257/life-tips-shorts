@@ -1,0 +1,23 @@
+{
+  "id": "2026-12-30",
+  "format": "quiz",
+  "title": "What should you spend money on to be HAPPIER? 💸 #shorts #psychology",
+  "description": "Pause and guess before the answer! 👀\n\nIn \"Buying Time Promotes Happiness\" (Whillans, Dunn, Smeets, Bekkers & Norton, PNAS 2017), surveys of thousands of adults in the US, Canada, Denmark and the Netherlands linked spending money to save time (like paying someone for a chore you hate) with higher life satisfaction. In a field experiment, 60 working adults in Vancouver reported more happiness after spending money on a time-saving purchase than on a material one. The researchers said the benefits aren't just for wealthy people.\n\nTry this: pick ONE small chore you could skip or share this week.\n\nSources:\n• PNAS (2017): https://pmc.ncbi.nlm.nih.gov/articles/PMC5559044\n• Harvard Business School Working Knowledge: https://www.library.hbs.edu/working-knowledge/want-to-be-happier-spend-some-money-on-avoiding-household-chores\n\n#psychology #money #happiness #time #selfcare",
+  "tags": ["psychology", "money", "happiness", "time", "self care", "shorts", "quiz"],
+  "sources": [
+    {"name": "Whillans et al., Buying time promotes happiness, PNAS 2017", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5559044"},
+    {"name": "HBS Working Knowledge: spend some money on avoiding household chores", "url": "https://www.library.hbs.edu/working-knowledge/want-to-be-happier-spend-some-money-on-avoiding-household-chores"}
+  ],
+  "theme": ["#E3F7EC", "#CBEFD9"],
+  "beats": [
+    {"type": "hook", "text": "Money CAN buy happiness? 💸", "seconds": 2},
+    {"type": "question", "label": "QUICK QUIZ", "question": "Which purchase made people HAPPIER in an experiment?", "answers": ["A new gadget", "New clothes", "Something that saves TIME"], "correct": 2, "seconds": 5},
+    {"type": "countdown"},
+    {"type": "reveal", "seconds": 2.5},
+    {"type": "say", "icon": "⏰", "text": "Spending on TIME-saving beat spending on stuff", "mood": "happy", "seconds": 4},
+    {"type": "say", "icon": "🌍", "text": "Surveys in 4 countries: buying time was linked to MORE life satisfaction", "mood": "shocked", "seconds": 4.5},
+    {"type": "say", "icon": "💡", "text": "And it's NOT just for rich people", "mood": "love", "seconds": 3},
+    {"type": "timer", "text": "Try it: pick ONE chore you could skip or share this week", "seconds": 4},
+    {"type": "outro", "text": "Follow for a new brain trick EVERY day 💜", "seconds": 3}
+  ]
+}
