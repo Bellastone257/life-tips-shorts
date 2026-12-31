@@ -461,5 +461,24 @@
         "error": "Automatic publishing to YouTube is not available on the Free plan right now. Use notification scheduling (Notify Me) instead, or upgrade your plan."
       }
     ]
+  },
+  {
+    "id": "2026-12-31",
+    "date": "2026-12-31T18:38:53.967Z",
+    "video": "https://github.com/Bellastone257/life-tips-shorts/releases/download/videos/2026-12-31.mp4",
+    "buffer": [
+      {
+        "service": "instagram",
+        "channel": "bellstone001",
+        "ok": true,
+        "post": "6b36a1332d966fc1e356da1e"
+      },
+      {
+        "service": "youtube",
+        "channel": "Lia Explains",
+        "ok": false,
+        "error": "Automatic publishing to YouTube is not available on the Free plan right now. Use notification scheduling (Notify Me) instead, or upgrade your plan."
+      }
+    ]
   }
 ]
