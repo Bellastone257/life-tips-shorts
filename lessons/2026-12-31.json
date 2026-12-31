@@ -1,0 +1,22 @@
+{
+  "id": "2026-12-31",
+  "format": "myth",
+  "title": "Willpower runs out like a battery? 🔋 Myth or fact #shorts #psychology",
+  "description": "Pause and guess before the answer! 👀 Happy New Year's Eve from Lia! 🎆\n\nThe idea that willpower is a limited \"battery\" that drains every time you resist something is called ego depletion. It was hugely popular, but big replication studies struggled to find it:\n• Hagger et al. (2016): 23 labs, 2,141 participants. The effect was tiny and statistically close to zero.\n• Vohs et al. (2021): 36 labs, 3,531 participants. The preregistered analyses did not find evidence for the effect.\nScientists still debate it, so \"probably a myth\" is the fairest answer.\n\nFor your 2027 goals: don't rely on willpower alone. Make good habits EASY and bad ones harder.\n\nSources:\n• Hagger et al., Perspectives on Psychological Science 2016: https://pubmed.ncbi.nlm.nih.gov/27474142\n• Vohs et al., Psychological Science 2021: https://pubmed.ncbi.nlm.nih.gov/34520296/\n\n#psychology #willpower #selfcontrol #newyear #motivation",
+  "tags": ["psychology", "willpower", "self control", "new year", "motivation", "shorts", "mythorfact"],
+  "sources": [
+    {"name": "Hagger et al., A Multilab Preregistered Replication of the Ego-Depletion Effect (2016)", "url": "https://pubmed.ncbi.nlm.nih.gov/27474142"},
+    {"name": "Vohs et al., A Multisite Preregistered Paradigmatic Test of the Ego-Depletion Effect (2021)", "url": "https://pubmed.ncbi.nlm.nih.gov/34520296/"}
+  ],
+  "theme": ["#E9E4FF", "#D7CFFF"],
+  "beats": [
+    {"type": "hook", "text": "Your willpower has a BATTERY? 🔋", "seconds": 2},
+    {"type": "question", "label": "MYTH or FACT?", "question": "Willpower runs out the more you use it", "answers": ["MYTH", "FACT"], "correct": 0, "seconds": 4},
+    {"type": "countdown"},
+    {"type": "reveal", "seconds": 2.5},
+    {"type": "say", "icon": "🔬", "text": "Huge tests with 23 and 36 labs couldn't find this effect", "mood": "shocked", "seconds": 4.5},
+    {"type": "say", "icon": "🤔", "text": "Scientists still debate it, so it's PROBABLY a myth", "mood": "neutral", "seconds": 4},
+    {"type": "say", "icon": "🎆", "text": "For 2027: make good habits EASY instead of relying on willpower", "mood": "happy", "seconds": 4.5},
+    {"type": "outro", "text": "Happy New Year! Follow for more 💜", "seconds": 3}
+  ]
+}
