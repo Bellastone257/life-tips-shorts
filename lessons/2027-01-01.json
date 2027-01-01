@@ -1,0 +1,22 @@
+{
+  "id": "2027-01-01",
+  "format": "which",
+  "title": "Your guilty pleasure can help your 2027 goals 🎧 Which one are you? #shorts #psychology",
+  "description": "Comment your letter 👇 Happy New Year from Lia! 🎆\n\nIt's called TEMPTATION BUNDLING: only allow yourself a guilty pleasure while doing something good for you.\n\nIn a 9-week study (Milkman, Minson & Volpp, Management Science 2014), 226 university gym members who wanted to work out more were given tempting audiobooks they could ONLY listen to at the gym. They visited the gym 51% more often than the control group, though the effect faded over time (especially after the Thanksgiving break). 61% of participants said they'd even pay to have their audiobooks locked at the gym.\n\nTry this: pair your 2027 goal with something you love (a podcast only while walking, a favorite show only while folding laundry).\n\nSources:\n• Milkman et al., Management Science 2014 (PubMed): https://pubmed.ncbi.nlm.nih.gov/25843979/\n• Knowledge at Wharton: https://knowledge.wharton.upenn.edu/article/researchers-used-hunger-games-encourage-healthier-choices/\n\n#psychology #newyear #goals #habits #motivation",
+  "tags": ["psychology", "temptation bundling", "new year", "goals", "habits", "shorts", "which one are you"],
+  "sources": [
+    {"name": "Milkman, Minson & Volpp, Holding the Hunger Games Hostage at the Gym, Management Science 2014", "url": "https://pubmed.ncbi.nlm.nih.gov/25843979/"},
+    {"name": "Knowledge at Wharton: using The Hunger Games to encourage healthier choices", "url": "https://knowledge.wharton.upenn.edu/article/researchers-used-hunger-games-encourage-healthier-choices/"}
+  ],
+  "theme": ["#FFF0DA", "#FFE2B5"],
+  "beats": [
+    {"type": "hook", "text": "Use your GUILTY pleasure for good 🎧", "seconds": 2},
+    {"type": "question", "label": "WHICH ONE ARE YOU?", "question": "What's your biggest guilty pleasure?", "answers": ["Bingeing shows", "Podcasts & audiobooks", "Scrolling & snacks"], "seconds": 5},
+    {"type": "countdown"},
+    {"type": "say", "icon": "🏋️", "text": "In a study, people could ONLY hear their audiobook at the gym", "mood": "neutral", "seconds": 4.5},
+    {"type": "say", "icon": "📈", "text": "They went to the gym 51% MORE often (at least at first)", "mood": "shocked", "seconds": 4.5},
+    {"type": "say", "icon": "🎁", "text": "It's called TEMPTATION BUNDLING", "mood": "happy", "seconds": 3},
+    {"type": "timer", "text": "Pick your combo: guilty pleasure ONLY while doing your 2027 goal", "seconds": 4},
+    {"type": "outro", "text": "Comment your letter 👇 Happy 2027 💜", "seconds": 3}
+  ]
+}
